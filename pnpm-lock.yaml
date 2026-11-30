@@ -199,7 +199,7 @@ importers:
         version: 2.1.5
       '@mark1russell7/rigor-statistics':
         specifier: ^0.2.2
-        version: 0.2.34
+        version: 0.2.37
       '@mark1russell7/ste-lint':
         specifier: ^0.9.0
         version: 0.9.0
@@ -235,7 +235,7 @@ importers:
         version: 0.4.8(zod@4.6.7)
       '@mark1russell7/rigor-generators':
         specifier: ^0.2.0
-        version: 0.2.8
+        version: 0.2.9
       '@mark1russell7/strategy-search':
         specifier: ^0.1.1
         version: 0.1.3
@@ -257,7 +257,7 @@ importers:
         version: 2.1.5
       '@mark1russell7/rigor-testkit':
         specifier: ^0.2.0
-        version: 0.2.2(@mark1russell7/rigor-generators@0.2.8)(fast-check@4.11.0)
+        version: 0.2.3(@mark1russell7/rigor-generators@0.2.9)(fast-check@4.11.0)
       '@types/node':
         specifier: ^26.6.5
         version: 26.6.11
@@ -514,6 +514,15 @@ packages:
       zod:
         optional: true
 
+  '@mark1russell7/algebra@0.9.12':
+    resolution: {integrity: sha512-UDsDKAfvyRj/0IwI1N2dOzH5E6SgjXWbRiomuH3bWMDbENlgFOROvu+78RVQJgv2y5VZPNjS2ccfiCGjMyVpSQ==}
+    engines: {node: '>=22.19'}
+    peerDependencies:
+      zod: ^4.1.0
+    peerDependenciesMeta:
+      zod:
+        optional: true
+
   '@mark1russell7/api-report@0.5.28':
     resolution: {integrity: sha512-YTtqBG6whqKcmpCNfwseCJ4maANljkxDy5AV70EjBsbPpEs1NznxgUh2VXaEtGTLcMSdL1mmxC/sKgxf/NDWJg==}
     engines: {node: '>=22'}
@@ -542,6 +551,10 @@ packages:
     resolution: {integrity: sha512-uOqrK6ZYqgbG8DLchTU2FO8DcNeeeLbNAqR8E3YTe/HKK3rk4ZpR0M0GlYG/7ApiWfrFkVhW1rCF6opaeiL16g==}
     engines: {node: '>=22.12'}
 
+  '@mark1russell7/collections@0.12.1':
+    resolution: {integrity: sha512-PlARqGiGhl3710Fz4UIlHcr9TDKBAiQn/3HrWhq++9bLR/jeOkxKYlxFULTyhBUy/7lOSxkYr2s222GRD9D2qg==}
+    engines: {node: '>=22.12'}
+
   '@mark1russell7/conventions@0.59.0':
     resolution: {integrity: sha512-LYn7CDE8P0mMyrc+sx1gnTiHKEdOCLcSrQ7YjfILhaltlZeZflDCazjgX2y9WrtruftRK3EUdqtfNgbJCN/uoQ==}
     engines: {node: '>=22'}
@@ -560,8 +573,8 @@ packages:
     resolution: {integrity: sha512-oW5FtKnNhK9DrpraHSkeFr2XQkGFOihc2smAkoyrFbee8gJUgObmv6DxYSvq1fn8HRjFrbBQl710PrUWLdyojQ==}
     engines: {node: '>=22'}
 
-  '@mark1russell7/geo@0.5.20':
-    resolution: {integrity: sha512-uTIYLJ7/u5G1RdFwV799vd6aPYQKrzs+8wKI5KyHe09vwcsgP5T7Zplk2eZfNZo9pw4GFSNL6yU/YMyeF+/ojA==}
+  '@mark1russell7/geo@0.5.25':
+    resolution: {integrity: sha512-TVtKQSZuYj956Xx1I9habtarI2kcwoE9mGDZaREIGqDaPl9rLj4iyyjLSLyYbz1h4zXy8/EA1XpyWm6b4PgN3Q==}
     engines: {node: '>=22.12'}
 
   '@mark1russell7/layout-contract@0.10.6':
@@ -585,6 +598,15 @@ packages:
       zod:
         optional: true
 
+  '@mark1russell7/quantity@0.5.2':
+    resolution: {integrity: sha512-m/dDRjpeStNdFY9nttGTI3SF6hPI6iS5HYiC87AYmBZDMeKlKoWIJNAqMLIWz+KXmDtB4FAzRSgctRtgI7dZRQ==}
+    engines: {node: '>=22.19'}
+    peerDependencies:
+      zod: ^4.1.0
+    peerDependenciesMeta:
+      zod:
+        optional: true
+
   '@mark1russell7/rational@0.1.3':
     resolution: {integrity: sha512-S28nfQFfRax40wbV9UTw711ZwnVB3rCW/SPpAuJtyKBh/zFbQx69+qnAeLF7u2B9GccaY75nIMZtN8mvgSRA1Q==}
     engines: {node: '>=22'}
@@ -593,25 +615,25 @@ packages:
     resolution: {integrity: sha512-WIo/zJhj8RRRdNCz8JKEXOMZ4iPSh1h3igFGiWgRoAZGgETPuW7bP2oBgKVbMKEHn66c+hoXuCnwrIjguBaByA==}
     engines: {node: '>=22'}
 
-  '@mark1russell7/rigor-generators@0.2.8':
-    resolution: {integrity: sha512-mOAbp1MAeA691c+TykkkTOrESWj6JdoCAjzpx8Ffja4fvWaA9m0p+lo90W6kdRPiENyZmxy3iBle1VMPlbYBPg==}
+  '@mark1russell7/rigor-generators@0.2.9':
+    resolution: {integrity: sha512-ssTLlGcAJ8Se13LEmj6YkkuKLtjZMtYEbZi/l/E4Y4z9pknGBepQOJzwKO3YNfPVRRwkUEvi0ECYDr7HoqsH1g==}
     engines: {node: '>=22'}
 
   '@mark1russell7/rigor-statistics@0.1.29':
     resolution: {integrity: sha512-Wh91NJIwxIRN3+a5V2bqUkMhdPcjHI+gVZBCnohf12ZegdSTNqGlpqS2WXYmrRVjasF9EBgm1lC8GQNYpBSg7Q==}
     engines: {node: '>=22'}
 
-  '@mark1russell7/rigor-statistics@0.2.34':
-    resolution: {integrity: sha512-aLvXKUwYA8qcaQeuoTMMecN90ceIBLO1ua/3dm3Ae4PXGAeV35rQxvhHXmhJBYGLg7LNh4Xq/dPQjsfT+oxi+Q==}
+  '@mark1russell7/rigor-statistics@0.2.37':
+    resolution: {integrity: sha512-SMFOJQk+5H2Xn0gCnQrSWfmiGS8L+wNJYi2McAUtvDap6vWuGEIC28GmBKq0SOUOG6V9NSDQsPgJ72CmgTjWXQ==}
     engines: {node: '>=22'}
 
-  '@mark1russell7/rigor-testkit@0.2.2':
-    resolution: {integrity: sha512-aMr9rtaVGr8TG5pvmT9bH8LhrLWjvz/N3JgqSTdgp29RYjgbMF2r1Omkv1Zn/9KAYoawFMcLr++UGXqmhXdl2A==}
+  '@mark1russell7/rigor-testkit@0.2.3':
+    resolution: {integrity: sha512-31ZjnjwaQBbM7mTZWBnKBrrrlOWlIJtvxOhC9i/uRjG/twZa+7/yLZfhW5WhboAL2O/a95P5EX5X/2OTouWxfw==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@mark1russell7/rigor-chaos': ^0.3.2
+      '@mark1russell7/rigor-chaos': ^0.3.2 || ^0.4.0
       '@mark1russell7/rigor-generators': ^0.1.18 || ^0.2.0
-      '@mark1russell7/rigor-proxy': ^0.4.1
+      '@mark1russell7/rigor-proxy': ^0.4.1 || ^0.5.0
       '@opentelemetry/api': ^1.10.0
       '@opentelemetry/api-logs': ^0.213.0 || ^0.223.0
       '@opentelemetry/sdk-logs': ^3.0.0
@@ -1410,8 +1432,8 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  postcss@8.5.33:
-    resolution: {integrity: sha512-RVHEU9/Pp1Fnjr/MpAJsZoADukCKhfIi15OunEYiGktIkYLkPVvC1sioWolGDS7XByMTx9m/IGbro0Js13zhnQ==}
+  postcss@8.5.34:
+    resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
     engines: {node: ^10 || ^12 || >=14}
 
   prompts@2.4.2:
@@ -1834,6 +1856,13 @@ snapshots:
     optionalDependencies:
       zod: 4.6.7
 
+  '@mark1russell7/algebra@0.9.12(zod@4.6.7)':
+    dependencies:
+      '@mark1russell7/quantity': 0.5.2(zod@4.6.7)
+      '@mark1russell7/rigor-statistics': 0.2.37
+    optionalDependencies:
+      zod: 4.6.7
+
   '@mark1russell7/api-report@0.5.28':
     dependencies:
       '@mark1russell7/conventions': 0.59.0
@@ -1860,6 +1889,14 @@ snapshots:
     transitivePeerDependencies:
       - zod
 
+  '@mark1russell7/collections@0.12.1(zod@4.6.7)':
+    dependencies:
+      '@mark1russell7/algebra': 0.9.12(zod@4.6.7)
+      '@mark1russell7/optional': 1.5.1
+      '@mark1russell7/rigor-statistics': 0.2.37
+    transitivePeerDependencies:
+      - zod
+
   '@mark1russell7/conventions@0.59.0':
     dependencies:
       '@mark1russell7/code-shape': 0.0.2
@@ -1880,10 +1917,13 @@ snapshots:
 
   '@mark1russell7/files@0.0.9': {}
 
-  '@mark1russell7/geo@0.5.20':
+  '@mark1russell7/geo@0.5.25(zod@4.6.7)':
     dependencies:
+      '@mark1russell7/collections': 0.12.1(zod@4.6.7)
       '@mark1russell7/optional': 1.5.1
       '@mark1russell7/predicates': 0.1.6
+    transitivePeerDependencies:
+      - zod
 
   '@mark1russell7/layout-contract@0.10.6(zod@4.6.7)':
     dependencies:
@@ -1905,23 +1945,29 @@ snapshots:
     optionalDependencies:
       zod: 4.6.7
 
+  '@mark1russell7/quantity@0.5.2(zod@4.6.7)':
+    dependencies:
+      '@mark1russell7/rational': 0.1.3
+    optionalDependencies:
+      zod: 4.6.7
+
   '@mark1russell7/rational@0.1.3': {}
 
   '@mark1russell7/rigor-generators@0.1.19': {}
 
-  '@mark1russell7/rigor-generators@0.2.8': {}
+  '@mark1russell7/rigor-generators@0.2.9': {}
 
   '@mark1russell7/rigor-statistics@0.1.29':
     dependencies:
       '@mark1russell7/rigor-generators': 0.1.19
 
-  '@mark1russell7/rigor-statistics@0.2.34':
+  '@mark1russell7/rigor-statistics@0.2.37':
     dependencies:
-      '@mark1russell7/rigor-generators': 0.2.8
+      '@mark1russell7/rigor-generators': 0.2.9
 
-  '@mark1russell7/rigor-testkit@0.2.2(@mark1russell7/rigor-generators@0.2.8)(fast-check@4.11.0)':
+  '@mark1russell7/rigor-testkit@0.2.3(@mark1russell7/rigor-generators@0.2.9)(fast-check@4.11.0)':
     optionalDependencies:
-      '@mark1russell7/rigor-generators': 0.2.8
+      '@mark1russell7/rigor-generators': 0.2.9
       fast-check: 4.11.0
 
   '@mark1russell7/room-view@0.2.4':
@@ -1933,7 +1979,7 @@ snapshots:
 
   '@mark1russell7/site-pages@0.8.10':
     dependencies:
-      '@mark1russell7/rigor-statistics': 0.2.34
+      '@mark1russell7/rigor-statistics': 0.2.37
 
   '@mark1russell7/ste-lint@0.9.0':
     dependencies:
@@ -1942,7 +1988,7 @@ snapshots:
 
   '@mark1russell7/strategy-search@0.1.3':
     dependencies:
-      '@mark1russell7/rigor-generators': 0.2.8
+      '@mark1russell7/rigor-generators': 0.2.9
       '@mark1russell7/strategy-space': 0.1.2
 
   '@mark1russell7/strategy-space@0.0.5':
@@ -1952,8 +1998,8 @@ snapshots:
 
   '@mark1russell7/strategy-space@0.1.2':
     dependencies:
-      '@mark1russell7/rigor-generators': 0.2.8
-      '@mark1russell7/rigor-statistics': 0.2.34
+      '@mark1russell7/rigor-generators': 0.2.9
+      '@mark1russell7/rigor-statistics': 0.2.37
 
   '@mark1russell7/template-cli@0.1.13':
     dependencies:
@@ -1983,7 +2029,7 @@ snapshots:
 
   '@mark1russell7/visuals@0.3.12(zod@4.6.7)':
     dependencies:
-      '@mark1russell7/geo': 0.5.20
+      '@mark1russell7/geo': 0.5.25(zod@4.6.7)
       '@mark1russell7/layout-contract': 0.10.6(zod@4.6.7)
     transitivePeerDependencies:
       - zod
@@ -2492,7 +2538,7 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  postcss@8.5.33:
+  postcss@8.5.34:
     dependencies:
       nanoid: 3.3.20
       picocolors: 1.1.1
@@ -2690,7 +2736,7 @@ snapshots:
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
-      postcss: 8.5.33
+      postcss: 8.5.34
       rolldown: 1.3.4
       tinyglobby: 0.2.17
     optionalDependencies:
