@@ -19,6 +19,9 @@ export type FieldSpec =
  * `idlePower` is its power at idle. The field `noise` is the most sound level of one part at 1 m, in dBA.
  * A memory part is one kit: `modules` modules of `moduleSize` each. The efficiency of a power supply is at a
  * half load, and its idle efficiency is at a load of 10 percent.
+ *
+ * The field `memoryFormFactor` of a board is the form of its memory slots. A desktop board takes the form `dimm`, and a
+ * laptop takes the form `so-dimm`.
  */
 export const PART_CLASSES = {
   cpu: {
@@ -34,6 +37,7 @@ export const PART_CLASSES = {
     sockets: { kind: "count" },
     formFactor: { kind: "text" },
     memoryType: { kind: "text" },
+    memoryFormFactor: { kind: "choice", options: ["dimm", "so-dimm"] },
     memorySlots: { kind: "count" },
     maxMemory: { kind: "amount", quantity: "data", unit: "GiB" },
     m2Slots: { kind: "count" },
@@ -43,6 +47,7 @@ export const PART_CLASSES = {
   },
   memory: {
     memoryType: { kind: "text" },
+    formFactor: { kind: "choice", options: ["dimm", "so-dimm"] },
     modules: { kind: "count" },
     moduleSize: { kind: "amount", quantity: "data", unit: "GiB" },
     power: { kind: "amount", quantity: "power", unit: "W" },
@@ -117,6 +122,17 @@ export type PartOf<C extends PartClass> = {
 /** This type is a part of each class. */
 export type Part = { [C in PartClass]: PartOf<C> }[PartClass];
 
+/** This type is a part of the class `C` of which some fields are not known. A field that is not known is absent. */
+export type KnownPartOf<C extends PartClass> = Pick<PartOf<C>, "id" | "class" | "name"> & {
+  readonly [K in keyof (typeof PART_CLASSES)[C]]?: FieldValue<(typeof PART_CLASSES)[C][K]> | undefined;
+};
+
+/**
+ * This type is a part of each class of which some fields are not known, for example a used part with no data sheet.
+ * Each `Part` is also a `KnownPart`. A rule that reads an absent field gives the verdict `unread`.
+ */
+export type KnownPart = { [C in PartClass]: KnownPartOf<C> }[PartClass];
+
 /** This function gives the schema of a field: a text, a list of texts, a count, a choice or an amount of its kind. */
 export const fieldSchema = (spec: FieldSpec): z.ZodType => {
   switch (spec.kind) {
@@ -133,20 +149,27 @@ export const fieldSchema = (spec: FieldSpec): z.ZodType => {
   }
 };
 
-const classSchema = (name: PartClass): z.ZodObject =>
-  z.strictObject({
-    id: z.string().trim().min(1),
-    class: z.literal(name),
-    name: z.string().trim().min(1),
-    ...Object.fromEntries(Object.entries(PART_CLASSES[name]).map(([field, spec]) => [field, fieldSchema(spec)])),
-  });
+const classSchema =
+  (known: boolean) =>
+  (name: PartClass): z.ZodObject =>
+    z.strictObject({
+      id: z.string().trim().min(1),
+      class: z.literal(name),
+      name: z.string().trim().min(1),
+      ...Object.fromEntries(Object.entries(PART_CLASSES[name]).map(([field, spec]) => [field, known ? fieldSchema(spec).optional() : fieldSchema(spec)])),
+    });
+
+const unionOf = (known: boolean): z.ZodType => z.discriminatedUnion("class", PART_CLASS_NAMES.map(classSchema(known)) as [z.ZodObject, ...z.ZodObject[]]);
 
 /** This schema accepts a part of each class. A field that is not in the class of the part is a problem. */
-export const partSchema: z.ZodType<Part> = z.discriminatedUnion("class", PART_CLASS_NAMES.map(classSchema) as [z.ZodObject, ...z.ZodObject[]]) as unknown as z.ZodType<Part>;
+export const partSchema: z.ZodType<Part> = unionOf(false) as unknown as z.ZodType<Part>;
+
+/** This schema accepts a part of each class with absent fields. A field with a value that is not valid is a problem. */
+export const knownPartSchema: z.ZodType<KnownPart> = unionOf(true) as unknown as z.ZodType<KnownPart>;
 
 /** This record is a catalog of parts by their ids, or the problems of the parts that are not valid. */
-export type CatalogResult =
-  | { readonly ok: true; readonly value: ReadonlyMap<string, Part> }
+export type CatalogResult<P extends KnownPart = Part> =
+  | { readonly ok: true; readonly value: ReadonlyMap<string, P> }
   | { readonly ok: false; readonly problems: readonly string[] };
 
 /**
@@ -157,10 +180,25 @@ export type CatalogResult =
  * @returns The catalog by id, or the problems
  */
 export function readCatalog(values: readonly unknown[]): CatalogResult {
+  return catalogOf(values, partSchema);
+}
+
+/**
+ * This function reads a list of parts with absent fields into a catalog. Use it for the parts of an inventory. The check of a design
+ * then gives `unread`, and not `fits`, for each rule that reads an absent field. Its problems are the problems of `readCatalog`.
+ *
+ * @param values - The parts as data
+ * @returns The catalog by id, or the problems
+ */
+export function readKnownCatalog(values: readonly unknown[]): CatalogResult<KnownPart> {
+  return catalogOf(values, knownPartSchema);
+}
+
+function catalogOf<P extends KnownPart>(values: readonly unknown[], schema: z.ZodType<P>): CatalogResult<P> {
   const problems: string[] = [];
-  const catalog = new Map<string, Part>();
+  const catalog = new Map<string, P>();
   values.forEach((value, index) => {
-    const parsed = partSchema.safeParse(value);
+    const parsed = schema.safeParse(value);
     if (!parsed.success) {
       const issue = parsed.error.issues[0];
       const where = issue === undefined || issue.path.length === 0 ? "" : ` at ${issue.path.join(".")}`;

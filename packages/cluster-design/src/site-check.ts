@@ -9,7 +9,7 @@ import { verdictOf, type Verdict } from "./check.ts";
 import { costVariables } from "./cost.ts";
 import type { Machine } from "./machine.ts";
 import { amountOf } from "./measure.ts";
-import type { Part } from "./parts.ts";
+import type { KnownPart } from "./parts.ts";
 import { siteTree, SITE_KEY, type Site } from "./site.ts";
 import { CONTINUOUS_LOAD, SITE_MEASURES, SITE_RULES, siteWorkRules, type SiteLevel, type SiteMeasure, type SiteRule } from "./site-formulas.ts";
 import { variablesOf, type DesignOptions } from "./variables.ts";
@@ -56,7 +56,7 @@ const DOMAINS = [NumDomain, BoolDomain, TextDomain];
 export function evaluateSite<T extends { readonly level: SiteLevel; readonly program: Expr }>(
   site: Site,
   machines: readonly Machine[],
-  catalog: ReadonlyMap<string, Part>,
+  catalog: ReadonlyMap<string, KnownPart>,
   items: readonly T[],
   options: SiteOptions = {},
 ): SiteEvaluationResult<T> {
@@ -112,7 +112,7 @@ export type SiteCheckResult = { readonly ok: true; readonly findings: readonly S
  * @param options - The continuous load limit of a circuit and the rules
  * @returns The findings in the order of the rules and the keys, or the problems of the input
  */
-export function checkSite(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, Part>, options: SiteCheckOptions = {}): SiteCheckResult {
+export function checkSite(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, options: SiteCheckOptions = {}): SiteCheckResult {
   const evaluated = evaluateSite(site, machines, catalog, options.rules ?? [...SITE_RULES, ...siteWorkRules(options.work ?? [])], options);
   if (!evaluated.ok) return evaluated;
   const findings = evaluated.evaluations.map(({ level, id, item, result }) => ({ level, id, rule: item.id, sentence: item.sentence, ...verdictOf(result) }));
@@ -147,7 +147,7 @@ export type SiteMeasureResult = { readonly ok: true; readonly values: readonly S
  * @param options - The continuous load limit of a circuit and the measures
  * @returns The values in the order of the measures and the keys, or the problems of the input
  */
-export function measureSite(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, Part>, options: SiteMeasureOptions = {}): SiteMeasureResult {
+export function measureSite(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, options: SiteMeasureOptions = {}): SiteMeasureResult {
   const evaluated = evaluateSite(site, machines, catalog, options.measures ?? SITE_MEASURES, options);
   if (!evaluated.ok) return evaluated;
   const values = evaluated.evaluations.map(({ level, id, item, result }) => ({ level, id, measure: item.id, unit: item.unit, ...amountOf(result) }));

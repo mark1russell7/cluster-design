@@ -20,6 +20,7 @@ export const SAMPLE_PARTS: readonly Part[] = [
     sockets: 1,
     formFactor: "micro-atx",
     memoryType: "ddr5",
+    memoryFormFactor: "dimm",
     memorySlots: 4,
     maxMemory: quantity(192, "GiB"),
     m2Slots: 2,
@@ -27,8 +28,8 @@ export const SAMPLE_PARTS: readonly Part[] = [
     power: quantity(30, "W"),
     idlePower: quantity(15, "W"),
   },
-  { id: "ram-2x16", class: "memory", name: "Memory kit, 2 x 16 GiB", memoryType: "ddr5", modules: 2, moduleSize: quantity(16, "GiB"), power: quantity(6, "W"), idlePower: quantity(2, "W") },
-  { id: "ram-ddr4", class: "memory", name: "Memory kit, DDR4", memoryType: "ddr4", modules: 2, moduleSize: quantity(16, "GiB"), power: quantity(6, "W"), idlePower: quantity(2, "W") },
+  { id: "ram-2x16", class: "memory", name: "Memory kit, 2 x 16 GiB", memoryType: "ddr5", formFactor: "dimm", modules: 2, moduleSize: quantity(16, "GiB"), power: quantity(6, "W"), idlePower: quantity(2, "W") },
+  { id: "ram-ddr4", class: "memory", name: "Memory kit, DDR4", memoryType: "ddr4", formFactor: "dimm", modules: 2, moduleSize: quantity(16, "GiB"), power: quantity(6, "W"), idlePower: quantity(2, "W") },
   { id: "ssd-m2", class: "storage", name: "Drive, M.2, 1 TB", interface: "m.2", capacity: quantity(1, "TB"), power: quantity(8, "W"), idlePower: quantity(1, "W"), noise: quantity(0, "dBA") },
   { id: "hdd-sata", class: "storage", name: "Drive, SATA, 4 TB", interface: "sata", capacity: quantity(4, "TB"), power: quantity(9, "W"), idlePower: quantity(5, "W"), noise: quantity(28, "dBA") },
   {

@@ -6,7 +6,7 @@ import type { Expr, Result } from "@mark1russell7/vex";
 import { detailOf } from "./check.ts";
 import { evaluateDesign, type DesignOptions } from "./evaluate.ts";
 import type { Machine } from "./machine.ts";
-import type { Part } from "./parts.ts";
+import type { KnownPart } from "./parts.ts";
 import {
   CORES,
   FREE_MEMORY,
@@ -114,7 +114,7 @@ export function amountOf(result: Result<unknown>): { readonly value?: number; re
  * @param options - The load limit of a power supply, the size of a job, the reserve of a machine and the measures
  * @returns The values in the order of the machines and the measures, or the problems of the input
  */
-export function measureDesign(machines: readonly Machine[], catalog: ReadonlyMap<string, Part>, options: MeasureOptions = {}): MeasureResult {
+export function measureDesign(machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, options: MeasureOptions = {}): MeasureResult {
   const evaluated = evaluateDesign(machines, catalog, options.measures ?? MACHINE_MEASURES, options);
   if (!evaluated.ok) return evaluated;
   const values = evaluated.evaluations.map(({ machine, item, result }) => ({ machine, measure: item.id, unit: item.unit, ...amountOf(result) }));

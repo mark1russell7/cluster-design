@@ -8,7 +8,7 @@ import { z } from "zod";
 import { addLines, workClassesById } from "./lines.ts";
 import { fieldValue, type Machine } from "./machine.ts";
 import type { WorkClass } from "./variables.ts";
-import { fieldSchema, type FieldSpec, type Part } from "./parts.ts";
+import { fieldSchema, type FieldSpec, type KnownPart } from "./parts.ts";
 
 /** The format of a site record. */
 export const SITE_FORMAT = "site/1";
@@ -149,7 +149,7 @@ const keysOf = (ids: readonly string[], prefix: string, label: string, problems:
  * @param work - The classes of work that the work lines name
  * @returns The tree, or the problems
  */
-export function siteTree(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, Part>, work: readonly WorkClass[] = []): SiteTreeResult {
+export function siteTree(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, work: readonly WorkClass[] = []): SiteTreeResult {
   const classes = workClassesById(work);
   const problems: string[] = [];
   const circuits = keysOf(

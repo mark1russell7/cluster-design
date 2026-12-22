@@ -42,6 +42,22 @@ A rule that cannot read a part gives `unread`, and not `fits`. For example, a ma
 
 The option `psuLoad` sets the load limit of a power supply, as a ratio of its output. The default is 0.8.
 
+### Parts with absent fields
+
+A used part often has no data sheet. `readKnownCatalog` reads a list of parts in which a field can be absent. Each function of this package that takes a catalog also takes this catalog. A rule that reads an absent field gives `unread`, and not `fits`. A field with a value that is not valid is a problem.
+
+### Typed parts
+
+`readTypedPart` reads one line that a person writes:
+
+```ts
+readTypedPart("2x16GB DDR4-3200 SO-DIMM");
+// { kind: "memory", count: 2, name: "16GB DDR4-3200 SO-DIMM",
+//   fields: { memoryType: "ddr4", formFactor: "so-dimm", modules: 1, moduleSize: 16 GiB }, facts: { speedMTs: 3200 } }
+```
+
+`fields` has the fields of the part class. `facts` has the other facts of the line. The kind can also be a thing that is not a part class, for example `switch`, `ups` or `other`. The result is a guess, so a person checks it.
+
 ## The fit rules
 
 | Rule | The sentence that it holds |
@@ -57,6 +73,7 @@ The option `psuLoad` sets the load limit of a power supply, as a ratio of its ou
 | `cooler-height` | Each cooler fits in the height of the case. |
 | `memory-count` | A machine has a memory kit. |
 | `memory-type` | Each memory kit has the memory type of the board. |
+| `memory-form` | Each memory kit has the form of the memory slots of the board. |
 | `memory-slots` | The memory modules fit in the memory slots of the board. |
 | `memory-size` | The memory is not more than the most memory of the board. |
 | `board-in-case` | The case takes the form factor of the board. |

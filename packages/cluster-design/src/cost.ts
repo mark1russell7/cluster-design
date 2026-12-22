@@ -12,7 +12,7 @@ import { app, axes, each, let_, lit, parent, ref, v, vexList, type Axis, type Ex
 import { z } from "zod";
 import type { Measure } from "./measure.ts";
 import type { Machine, PartLine } from "./machine.ts";
-import type { Part } from "./parts.ts";
+import type { KnownPart } from "./parts.ts";
 import { contains, partLines, STRICT, totalOfCount } from "./program.ts";
 import { SITE_COST, SITE_IDLE_COST, SITE_RUNNER_SLOTS, type SiteMeasure } from "./site-formulas.ts";
 
@@ -117,7 +117,7 @@ const stockSchema = z.array(z.strictObject({ part: id, count: z.number().int().p
  */
 export function costVariables(
   options: CostOptions | undefined,
-  catalog: ReadonlyMap<string, Part>,
+  catalog: ReadonlyMap<string, KnownPart>,
   machines: readonly Machine[],
 ): { readonly problems: readonly string[]; readonly vars: Readonly<Record<string, unknown>> } {
   const problems: string[] = [];

@@ -108,6 +108,8 @@ HOURS_PER_MONTH: build/site.chunk.d.ts#HOURS_PER_MONTH
 IDLE_DRAW: build/index.d.ts#IDLE_DRAW
 JOB_MEMORY: build/index.d.ts#JOB_MEMORY
 JOB_THREADS: build/index.d.ts#JOB_THREADS
+KnownPart: build/site.chunk.d.ts#KnownPart
+KnownPartOf: build/site.chunk.d.ts#KnownPartOf
 MACHINE_COST_MEASURES: build/site.chunk.d.ts#MACHINE_COST_MEASURES
 MACHINE_MEASURES: build/site.chunk.d.ts#MACHINE_MEASURES
 MEMORY: build/index.d.ts#MEMORY
@@ -120,6 +122,7 @@ MeasureValue: build/site.chunk.d.ts#MeasureValue
 NOISE: build/index.d.ts#NOISE
 NOISE_ENERGY: build/index.d.ts#NOISE_ENERGY
 NOISY_CLASSES: build/index.d.ts#NOISY_CLASSES
+OTHER_PART_KINDS: build/index.d.ts#OTHER_PART_KINDS
 OWNED: build/site.chunk.d.ts#OWNED
 OWN_USE_FROM_POINTS: build/index.d.ts#OWN_USE_FROM_POINTS
 Outcome: build/index.d.ts#Outcome
@@ -197,6 +200,10 @@ SplitStage: build/index.d.ts#SplitStage
 StageSlot: build/index.d.ts#StageSlot
 THREADS: build/index.d.ts#THREADS
 TOTAL_COST: build/site.chunk.d.ts#TOTAL_COST
+TYPED_PART_LENGTH: build/index.d.ts#TYPED_PART_LENGTH
+TypedPart: build/index.d.ts#TypedPart
+TypedPartKind: build/index.d.ts#TypedPartKind
+TypedPartValue: build/index.d.ts#TypedPartValue
 USABLE_FROM_POINTS: build/index.d.ts#USABLE_FROM_POINTS
 Verdict: build/index.d.ts#Verdict
 WALL_IDLE_POWER: build/index.d.ts#WALL_IDLE_POWER
@@ -226,6 +233,7 @@ evolveDesigns: build/index.d.ts#evolveDesigns
 fieldSchema: build/site.chunk.d.ts#fieldSchema
 fieldValue: build/site.chunk.d.ts#fieldValue
 freeCounts: build/index.d.ts#freeCounts
+knownPartSchema: build/site.chunk.d.ts#knownPartSchema
 levelOf: build/index.d.ts#levelOf
 lineRecord: build/site.chunk.d.ts#lineRecord
 machineSchema: build/site.chunk.d.ts#machineSchema
@@ -238,8 +246,10 @@ placeMachines: build/index.d.ts#placeMachines
 priceListSchema: build/site.chunk.d.ts#priceListSchema
 readBackup: build/index.d.ts#readBackup
 readCatalog: build/site.chunk.d.ts#readCatalog
+readKnownCatalog: build/site.chunk.d.ts#readKnownCatalog
 readPrices: build/site.chunk.d.ts#readPrices
 readSite: build/site.chunk.d.ts#readSite
+readTypedPart: build/index.d.ts#readTypedPart
 siteSchema: build/site.chunk.d.ts#siteSchema
 siteTree: build/site.chunk.d.ts#siteTree
 siteWorkMeasures: build/site.chunk.d.ts#siteWorkMeasures
@@ -567,7 +577,7 @@ export interface DesignEvolveOptions extends DesignSearchOptions {
 
 ### build/index.d.ts#DesignInput
 export interface DesignInput {
-  readonly catalog: ReadonlyMap<string, Part>;
+  readonly catalog: ReadonlyMap<string, KnownPart>;
   readonly site: Site;
   readonly fixed?: readonly Machine[];
   readonly prefix?: string;
@@ -694,6 +704,9 @@ export declare const NOISE_ENERGY: Expr;
 
 ### build/index.d.ts#NOISY_CLASSES
 export declare const NOISY_CLASSES: readonly PartClass[];
+
+### build/index.d.ts#OTHER_PART_KINDS
+export declare const OTHER_PART_KINDS: readonly ["sbc", "ups", "router", "switch", "nic", "cable", "other"];
 
 ### build/index.d.ts#OWN_USE_FROM_POINTS
 export declare const OWN_USE_FROM_POINTS: Expr;
@@ -846,6 +859,24 @@ export interface StageSlot extends Slot {
 ### build/index.d.ts#THREADS
 export declare const THREADS: Expr;
 
+### build/index.d.ts#TYPED_PART_LENGTH
+export declare const TYPED_PART_LENGTH = 300;
+
+### build/index.d.ts#TypedPart
+export interface TypedPart {
+  readonly kind: TypedPartKind;
+  readonly count: number;
+  readonly name: string;
+  readonly fields: Readonly<Record<string, TypedPartValue>>;
+  readonly facts: Readonly<Record<string, TypedPartValue>>;
+}
+
+### build/index.d.ts#TypedPartKind
+export type TypedPartKind = PartClass | (typeof OTHER_PART_KINDS)[number];
+
+### build/index.d.ts#TypedPartValue
+export type TypedPartValue = string | number | Quantity;
+
 ### build/index.d.ts#USABLE_FROM_POINTS
 export declare const USABLE_FROM_POINTS: Expr;
 
@@ -877,19 +908,19 @@ export declare function backupSpace(backup: Backup, options?: BackupOptions): Ba
 export declare function checkBackup(backup: Backup, options?: BackupCheckOptions): BackupCheckResult;
 
 ### build/index.d.ts#checkDesign
-export declare function checkDesign(machines: readonly Machine[], catalog: ReadonlyMap<string, Part>, options?: CheckOptions): CheckResult;
+export declare function checkDesign(machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, options?: CheckOptions): CheckResult;
 
 ### build/index.d.ts#checkDesignConfig
 export declare function checkDesignConfig(design: DesignSpace, config: StrategyConfig, input: DesignInput, options?: DesignCheckOptions): Outcome<DesignVerdict>;
 
 ### build/index.d.ts#checkSite
-export declare function checkSite(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, Part>, options?: SiteCheckOptions): SiteCheckResult;
+export declare function checkSite(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, options?: SiteCheckOptions): SiteCheckResult;
 
 ### build/index.d.ts#designOf
 export declare function designOf(design: DesignSpace, config: StrategyConfig, input: DesignInput): Outcome<Design>;
 
 ### build/index.d.ts#designSpace
-export declare function designSpace(catalog: ReadonlyMap<string, Part>, options?: DesignSpaceOptions): Outcome<DesignSpace>;
+export declare function designSpace(catalog: ReadonlyMap<string, KnownPart>, options?: DesignSpaceOptions): Outcome<DesignSpace>;
 
 ### build/index.d.ts#detailOf
 export declare function detailOf(error: VexError): string;
@@ -903,13 +934,13 @@ export declare function evaluateBackup<T extends {
 export declare function evaluateSite<T extends {
   readonly level: SiteLevel;
   readonly program: Expr;
-}>(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, Part>, items: readonly T[], options?: SiteOptions): SiteEvaluationResult<T>;
+}>(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, items: readonly T[], options?: SiteOptions): SiteEvaluationResult<T>;
 
 ### build/index.d.ts#evolveDesigns
 export declare function evolveDesigns(design: DesignSpace, input: DesignInput, options: DesignEvolveOptions): Outcome<DesignEvolution>;
 
 ### build/index.d.ts#freeCounts
-export declare function freeCounts(site: Site, fixed: readonly Machine[], catalog: ReadonlyMap<string, Part>): FreeCounts;
+export declare function freeCounts(site: Site, fixed: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>): FreeCounts;
 
 ### build/index.d.ts#levelOf
 export declare const levelOf: (energy: Expr) => Expr;
@@ -918,16 +949,19 @@ export declare const levelOf: (energy: Expr) => Expr;
 export declare function measureBackup(backup: Backup, options?: BackupMeasureOptions): BackupMeasureResult;
 
 ### build/index.d.ts#measureSite
-export declare function measureSite(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, Part>, options?: SiteMeasureOptions): SiteMeasureResult;
+export declare function measureSite(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, options?: SiteMeasureOptions): SiteMeasureResult;
 
 ### build/index.d.ts#overall
 export declare function overall(findings: readonly Pick<Finding, "verdict">[]): Verdict;
 
 ### build/index.d.ts#placeMachines
-export declare function placeMachines(site: Site, fixed: readonly Machine[], added: readonly Machine[], catalog: ReadonlyMap<string, Part>, placement: Placement): Outcome<readonly Place[]>;
+export declare function placeMachines(site: Site, fixed: readonly Machine[], added: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, placement: Placement): Outcome<readonly Place[]>;
 
 ### build/index.d.ts#readBackup
 export declare function readBackup(value: unknown): BackupResult;
+
+### build/index.d.ts#readTypedPart
+export declare function readTypedPart(text: string): TypedPart;
 
 ### build/index.d.ts#sweepDesigns
 export declare function sweepDesigns(design: DesignSpace, input: DesignInput, options: DesignSweepOptions): Outcome<DesignSweep>;
@@ -990,9 +1024,9 @@ declare const CIRCUIT_PLUGS: Expr;
 declare const CLUSTER_KEY = "cluster";
 
 ### build/site.chunk.d.ts#CatalogResult
-type CatalogResult = {
+type CatalogResult<P extends KnownPart = Part> = {
   readonly ok: true;
-  readonly value: ReadonlyMap<string, Part>;
+  readonly value: ReadonlyMap<string, P>;
 } | {
   readonly ok: false;
   readonly problems: readonly string[];
@@ -1108,6 +1142,12 @@ declare const HORIZON = "horizon";
 ### build/site.chunk.d.ts#HOURS_PER_MONTH
 declare const HOURS_PER_MONTH: number;
 
+### build/site.chunk.d.ts#KnownPart
+type KnownPart = { [C in PartClass]: KnownPartOf<C>; }[PartClass];
+
+### build/site.chunk.d.ts#KnownPartOf
+type KnownPartOf<C extends PartClass> = Pick<PartOf<C>, "id" | "class" | "name"> & { readonly [K in keyof (typeof PART_CLASSES)[C]]?: FieldValue<(typeof PART_CLASSES)[C][K]> | undefined; };
+
 ### build/site.chunk.d.ts#MACHINE_COST_MEASURES
 declare const MACHINE_COST_MEASURES: readonly Measure[];
 
@@ -1199,6 +1239,10 @@ declare const PART_CLASSES: {
     readonly memoryType: {
       readonly kind: "text";
     };
+    readonly memoryFormFactor: {
+      readonly kind: "choice";
+      readonly options: readonly ["dimm", "so-dimm"];
+    };
     readonly memorySlots: {
       readonly kind: "count";
     };
@@ -1227,6 +1271,10 @@ declare const PART_CLASSES: {
   readonly memory: {
     readonly memoryType: {
       readonly kind: "text";
+    };
+    readonly formFactor: {
+      readonly kind: "choice";
+      readonly options: readonly ["dimm", "so-dimm"];
     };
     readonly modules: {
       readonly kind: "count";
@@ -1653,18 +1701,18 @@ declare function amountOf(result: Result<unknown>): {
 };
 
 ### build/site.chunk.d.ts#costVariables
-declare function costVariables(options: CostOptions | undefined, catalog: ReadonlyMap<string, Part>, machines: readonly Machine[]): {
+declare function costVariables(options: CostOptions | undefined, catalog: ReadonlyMap<string, KnownPart>, machines: readonly Machine[]): {
   readonly problems: readonly string[];
   readonly vars: Readonly<Record<string, unknown>>;
 };
 
 ### build/site.chunk.d.ts#designTree
-declare function designTree(machines: readonly Machine[], catalog: ReadonlyMap<string, Part>, work?: readonly WorkClass[]): DesignTreeResult;
+declare function designTree(machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, work?: readonly WorkClass[]): DesignTreeResult;
 
 ### build/site.chunk.d.ts#evaluateDesign
 declare function evaluateDesign<T extends {
   readonly program: Expr;
-}>(machines: readonly Machine[], catalog: ReadonlyMap<string, Part>, items: readonly T[], options?: DesignOptions): DesignEvaluation<T>;
+}>(machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, items: readonly T[], options?: DesignOptions): DesignEvaluation<T>;
 
 ### build/site.chunk.d.ts#fieldSchema
 declare const fieldSchema: (spec: FieldSpec) => z.ZodType;
@@ -1672,14 +1720,17 @@ declare const fieldSchema: (spec: FieldSpec) => z.ZodType;
 ### build/site.chunk.d.ts#fieldValue
 declare const fieldValue: (spec: FieldSpec, value: unknown) => unknown;
 
+### build/site.chunk.d.ts#knownPartSchema
+declare const knownPartSchema: z.ZodType<KnownPart>;
+
 ### build/site.chunk.d.ts#lineRecord
-declare function lineRecord(part: Part, count: number): Readonly<Record<string, unknown>>;
+declare function lineRecord(part: KnownPart, count: number): Readonly<Record<string, unknown>>;
 
 ### build/site.chunk.d.ts#machineSchema
 declare const machineSchema: z.ZodType<Machine>;
 
 ### build/site.chunk.d.ts#measureDesign
-declare function measureDesign(machines: readonly Machine[], catalog: ReadonlyMap<string, Part>, options?: MeasureOptions): MeasureResult;
+declare function measureDesign(machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, options?: MeasureOptions): MeasureResult;
 
 ### build/site.chunk.d.ts#partSchema
 declare const partSchema: z.ZodType<Part>;
@@ -1689,6 +1740,9 @@ declare const priceListSchema: z.ZodType<PriceList>;
 
 ### build/site.chunk.d.ts#readCatalog
 declare function readCatalog(values: readonly unknown[]): CatalogResult;
+
+### build/site.chunk.d.ts#readKnownCatalog
+declare function readKnownCatalog(values: readonly unknown[]): CatalogResult<KnownPart>;
 
 ### build/site.chunk.d.ts#readPrices
 declare function readPrices(value: unknown): PriceListResult;
@@ -1700,7 +1754,7 @@ declare function readSite(value: unknown): SiteResult;
 declare const siteSchema: z.ZodType<Site>;
 
 ### build/site.chunk.d.ts#siteTree
-declare function siteTree(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, Part>, work?: readonly WorkClass[]): SiteTreeResult;
+declare function siteTree(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, work?: readonly WorkClass[]): SiteTreeResult;
 
 ### build/site.chunk.d.ts#siteWorkMeasures
 declare function siteWorkMeasures(classes: readonly WorkClass[]): readonly SiteMeasure[];

@@ -31,7 +31,7 @@ import {
 import { checkDesign, overall, verdictOf, type Finding, type Verdict } from "./check.ts";
 import { evaluateDesign, type DesignOptions } from "./evaluate.ts";
 import type { Machine, PartLine, WorkLine } from "./machine.ts";
-import type { Part, PartClass } from "./parts.ts";
+import type { KnownPart, PartClass } from "./parts.ts";
 import { FIT_RULES, type FitRule } from "./rules.ts";
 import { checkSite, type SiteFinding, type SiteOptions } from "./site-check.ts";
 import { SITE_RULES, type SiteRule } from "./site-formulas.ts";
@@ -211,7 +211,7 @@ function stageSlots(slots: readonly Slot[]): StageSlot[] {
  * This function gives the verdicts of one rule at each machine. The machines hold only the lines that the rule reads.
  * An input problem gives no verdicts, so the caller derives nothing from it.
  */
-function verdictsOf(machines: readonly Machine[], catalog: ReadonlyMap<string, Part>, rule: FitRule, options: DesignOptions): Map<string, Verdict> {
+function verdictsOf(machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, rule: FitRule, options: DesignOptions): Map<string, Verdict> {
   const evaluated = evaluateDesign(machines, catalog, [rule], options);
   const verdicts = new Map<string, Verdict>();
   if (!evaluated.ok) return verdicts;
@@ -231,7 +231,7 @@ const allBreak = (verdicts: ReadonlyMap<string, Verdict>, ids: readonly string[]
  * @param options - The slots, the range of the copies, the fit rules and the options of the evaluation
  * @returns The design space, or the problems
  */
-export function designSpace(catalog: ReadonlyMap<string, Part>, options: DesignSpaceOptions = {}): Outcome<DesignSpace> {
+export function designSpace(catalog: ReadonlyMap<string, KnownPart>, options: DesignSpaceOptions = {}): Outcome<DesignSpace> {
   const slots = stageSlots(options.slots ?? DEFAULT_SLOTS);
   const copies = options.copies ?? DEFAULT_COPIES;
   const rules = options.derive === false ? [] : (options.rules ?? FIT_RULES);
@@ -250,7 +250,7 @@ export function designSpace(catalog: ReadonlyMap<string, Part>, options: DesignS
   const slotCount = new Map<PartClass, number>();
   for (const slot of slots) slotCount.set(slot.class, (slotCount.get(slot.class) ?? 0) + 1);
   const single = (name: PartClass): boolean => slotCount.get(name) === 1;
-  const options_ = new Map<string, Part[]>(slots.map((slot) => [slot.stage, [...catalog.values()].filter((part) => part.class === slot.class)]));
+  const options_ = new Map<string, KnownPart[]>(slots.map((slot) => [slot.stage, [...catalog.values()].filter((part) => part.class === slot.class)]));
 
   const excluded: Exclusion[] = [];
   for (const rule of rules) {
@@ -278,7 +278,7 @@ export function designSpace(catalog: ReadonlyMap<string, Part>, options: DesignS
     const [a, b] = rule.classes.map((name) => used.find((s) => s.class === name));
     if (a === undefined || b === undefined || !single(a.class) || !single(b.class)) continue;
     const machines: Machine[] = [];
-    const pairs: { readonly p: Part; readonly q: Part; readonly ids: string[] }[] = [];
+    const pairs: { readonly p: KnownPart; readonly q: KnownPart; readonly ids: string[] }[] = [];
     for (const p of options_.get(a.stage) ?? []) {
       for (const q of options_.get(b.stage) ?? []) {
         const ids: string[] = [];
@@ -371,7 +371,7 @@ function splitStages(split: readonly SplitRange[], work: readonly WorkClass[], p
  * Each new machine takes one place, and the sum of the min counts of its power supplies in plugs. A count above the min
  * takes more, so the limit holds for each count. A machine with no power supply takes no plug and gets no limit of plugs.
  */
-function copiesLimits(input: Pick<DesignInput, "site" | "fixed">, catalog: ReadonlyMap<string, Part>, used: readonly StageSlot[], rules: readonly SiteRule[]): CopiesLimit[] {
+function copiesLimits(input: Pick<DesignInput, "site" | "fixed">, catalog: ReadonlyMap<string, KnownPart>, used: readonly StageSlot[], rules: readonly SiteRule[]): CopiesLimit[] {
   const { rooms, circuits } = freeCounts(input.site, input.fixed ?? [], catalog);
   const sum = (counts: ReadonlyMap<string, number>): number => [...counts.values()].reduce((n, free) => n + Math.max(0, free), 0);
   const ids = new Set(rules.map((rule) => rule.id));
@@ -390,7 +390,7 @@ function copiesLimits(input: Pick<DesignInput, "site" | "fixed">, catalog: Reado
 
 /** This record is the input of a design: the catalog, the site, and the machines that the site already has. */
 export interface DesignInput {
-  readonly catalog: ReadonlyMap<string, Part>;
+  readonly catalog: ReadonlyMap<string, KnownPart>;
   /** The site. Its places hold the fixed machines. */
   readonly site: Site;
   /** The machines that the site already has. The default is no machine. */
@@ -411,7 +411,7 @@ const countIn = (params: Readonly<Record<string, ParamValue>> | undefined, range
   return typeof value === "number" ? value : range.min;
 };
 
-const plugsOf = (machine: Machine, catalog: ReadonlyMap<string, Part>): number =>
+const plugsOf = (machine: Machine, catalog: ReadonlyMap<string, KnownPart>): number =>
   machine.lines.reduce((n, line) => n + (catalog.get(line.part)?.class === "psu" ? line.count : 0), 0);
 
 /** This record is the free places of each room and the free sockets of each circuit of a site, by their ids. A count below 0 tells that the fixed machines already break a rule. */
@@ -429,7 +429,7 @@ export interface FreeCounts {
  * @param catalog - The parts by their ids
  * @returns The free places of each room and the free sockets of each circuit
  */
-export function freeCounts(site: Site, fixed: readonly Machine[], catalog: ReadonlyMap<string, Part>): FreeCounts {
+export function freeCounts(site: Site, fixed: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>): FreeCounts {
   const byId = new Map(fixed.map((machine) => [machine.id, machine]));
   const rooms = new Map(site.rooms.map((room) => [room.id, room.places - site.places.filter((p) => p.room === room.id).length]));
   const circuits = new Map(
@@ -463,7 +463,7 @@ export function placeMachines(
   site: Site,
   fixed: readonly Machine[],
   added: readonly Machine[],
-  catalog: ReadonlyMap<string, Part>,
+  catalog: ReadonlyMap<string, KnownPart>,
   placement: Placement,
 ): Outcome<readonly Place[]> {
   const problems: string[] = [];

@@ -80,6 +80,12 @@ export const FIT_RULES: readonly FitRule[] = [
     program: let_({ type: the("board", "memoryType") }, every("memory", app("eq", ref("memoryType"), v("type")))),
   },
   {
+    id: "memory-form",
+    sentence: "Each memory kit has the form of the memory slots of the board.",
+    classes: ["memory", "board"],
+    program: let_({ form: the("board", "memoryFormFactor") }, every("memory", app("eq", ref("formFactor"), v("form")))),
+  },
+  {
     id: "memory-slots",
     sentence: "The memory modules fit in the memory slots of the board.",
     classes: ["memory", "board"],

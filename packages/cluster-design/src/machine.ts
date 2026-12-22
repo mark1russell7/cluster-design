@@ -5,7 +5,7 @@
  */
 import { space, type Space } from "@mark1russell7/vex";
 import { z } from "zod";
-import type { Part } from "./parts.ts";
+import type { KnownPart } from "./parts.ts";
 import { addLines, workClassesById } from "./lines.ts";
 import type { WorkClass } from "./variables.ts";
 
@@ -61,7 +61,7 @@ export type DesignTreeResult =
  * @param work - The classes of work that the work lines name
  * @returns The tree, or the problems
  */
-export function designTree(machines: readonly Machine[], catalog: ReadonlyMap<string, Part>, work: readonly WorkClass[] = []): DesignTreeResult {
+export function designTree(machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, work: readonly WorkClass[] = []): DesignTreeResult {
   const problems: string[] = [];
   const records: Record<string, unknown> = { [CLUSTER_KEY]: { kind: "cluster" } };
   const parents: Record<string, string | null> = { [CLUSTER_KEY]: null };

@@ -5,7 +5,7 @@
 import type { Result, VexError } from "@mark1russell7/vex";
 import { evaluateDesign, type DesignOptions } from "./evaluate.ts";
 import type { Machine } from "./machine.ts";
-import type { Part } from "./parts.ts";
+import type { KnownPart } from "./parts.ts";
 import { FIT_RULES, type FitRule } from "./rules.ts";
 
 /** This type is the verdict of a rule at a machine: the parts fit, the parts break the rule, or no read. */
@@ -57,7 +57,7 @@ export function verdictOf(result: Result<unknown>): { readonly verdict: Verdict;
  * @param options - The load limit of a power supply and the rules
  * @returns The findings in the order of the machines and the rules, or the problems of the input
  */
-export function checkDesign(machines: readonly Machine[], catalog: ReadonlyMap<string, Part>, options: CheckOptions = {}): CheckResult {
+export function checkDesign(machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, options: CheckOptions = {}): CheckResult {
   const evaluated = evaluateDesign(machines, catalog, options.rules ?? FIT_RULES, options);
   if (!evaluated.ok) return evaluated;
   const findings = evaluated.evaluations.map(({ machine, item, result }) => ({ machine, rule: item.id, sentence: item.sentence, ...verdictOf(result) }));
