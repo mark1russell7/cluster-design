@@ -1003,28 +1003,28 @@ export declare const SAMPLE_PRICES: PriceList;
 export declare const SAMPLE_SITE: Site;
 
 ### build/site.chunk.d.ts#BUSY
-declare const BUSY = "busy";
+export declare const BUSY = "busy";
 
 ### build/site.chunk.d.ts#CIRCUIT_CURRENT
-declare const CIRCUIT_CURRENT: Expr;
+export declare const CIRCUIT_CURRENT: Expr;
 
 ### build/site.chunk.d.ts#CIRCUIT_IDLE_LOAD
-declare const CIRCUIT_IDLE_LOAD: Expr;
+export declare const CIRCUIT_IDLE_LOAD: Expr;
 
 ### build/site.chunk.d.ts#CIRCUIT_LIMIT
-declare const CIRCUIT_LIMIT: Expr;
+export declare const CIRCUIT_LIMIT: Expr;
 
 ### build/site.chunk.d.ts#CIRCUIT_LOAD
-declare const CIRCUIT_LOAD: Expr;
+export declare const CIRCUIT_LOAD: Expr;
 
 ### build/site.chunk.d.ts#CIRCUIT_PLUGS
-declare const CIRCUIT_PLUGS: Expr;
+export declare const CIRCUIT_PLUGS: Expr;
 
 ### build/site.chunk.d.ts#CLUSTER_KEY
-declare const CLUSTER_KEY = "cluster";
+export declare const CLUSTER_KEY = "cluster";
 
 ### build/site.chunk.d.ts#CatalogResult
-type CatalogResult<P extends KnownPart = Part> = {
+export type CatalogResult<P extends KnownPart = Part> = {
   readonly ok: true;
   readonly value: ReadonlyMap<string, P>;
 } | {
@@ -1033,7 +1033,7 @@ type CatalogResult<P extends KnownPart = Part> = {
 };
 
 ### build/site.chunk.d.ts#Circuit
-interface Circuit {
+export interface Circuit {
   readonly id: string;
   readonly voltage: Quantity;
   readonly breaker: Quantity;
@@ -1042,7 +1042,7 @@ interface Circuit {
 }
 
 ### build/site.chunk.d.ts#CostOptions
-interface CostOptions {
+export interface CostOptions {
   readonly prices?: PriceList;
   readonly stock?: readonly PartLine[];
   readonly owned?: readonly string[];
@@ -1051,22 +1051,22 @@ interface CostOptions {
 }
 
 ### build/site.chunk.d.ts#DEFAULT_BUSY
-declare const DEFAULT_BUSY = 1;
+export declare const DEFAULT_BUSY = 1;
 
 ### build/site.chunk.d.ts#DEFAULT_HORIZON
-declare const DEFAULT_HORIZON: Quantity;
+export declare const DEFAULT_HORIZON: Quantity;
 
 ### build/site.chunk.d.ts#DEFAULT_JOB
-declare const DEFAULT_JOB: Share;
+export declare const DEFAULT_JOB: Share;
 
 ### build/site.chunk.d.ts#DEFAULT_PSU_LOAD
-declare const DEFAULT_PSU_LOAD = .8;
+export declare const DEFAULT_PSU_LOAD = .8;
 
 ### build/site.chunk.d.ts#DEFAULT_RESERVE
-declare const DEFAULT_RESERVE: Share;
+export declare const DEFAULT_RESERVE: Share;
 
 ### build/site.chunk.d.ts#DesignEvaluation
-type DesignEvaluation<T> = {
+export type DesignEvaluation<T> = {
   readonly ok: true;
   readonly evaluations: readonly Evaluation<T>[];
 } | {
@@ -1075,7 +1075,7 @@ type DesignEvaluation<T> = {
 };
 
 ### build/site.chunk.d.ts#DesignOptions
-interface DesignOptions {
+export interface DesignOptions {
   readonly psuLoad?: number;
   readonly job?: Share;
   readonly reserve?: Share;
@@ -1084,13 +1084,13 @@ interface DesignOptions {
 }
 
 ### build/site.chunk.d.ts#DesignTree
-interface DesignTree {
+export interface DesignTree {
   readonly space: Space<string, unknown>;
   readonly keys: ReadonlyMap<string, string>;
 }
 
 ### build/site.chunk.d.ts#DesignTreeResult
-type DesignTreeResult = {
+export type DesignTreeResult = {
   readonly ok: true;
   readonly value: DesignTree;
 } | {
@@ -1099,17 +1099,17 @@ type DesignTreeResult = {
 };
 
 ### build/site.chunk.d.ts#ENERGY_COST
-declare const ENERGY_COST: Expr;
+export declare const ENERGY_COST: Expr;
 
 ### build/site.chunk.d.ts#Evaluation
-interface Evaluation<T> {
+export interface Evaluation<T> {
   readonly machine: string;
   readonly item: T;
   readonly result: Result<unknown>;
 }
 
 ### build/site.chunk.d.ts#FieldSpec
-type FieldSpec = {
+export type FieldSpec = {
   readonly kind: "text";
 } | {
   readonly kind: "texts";
@@ -1125,7 +1125,7 @@ type FieldSpec = {
 };
 
 ### build/site.chunk.d.ts#FieldValue
-type FieldValue<F> = F extends {
+export type FieldValue<F> = F extends {
   readonly kind: "text";
 } ? string : F extends {
   readonly kind: "texts";
@@ -1137,32 +1137,32 @@ type FieldValue<F> = F extends {
 } ? O : Quantity;
 
 ### build/site.chunk.d.ts#HORIZON
-declare const HORIZON = "horizon";
+export declare const HORIZON = "horizon";
 
 ### build/site.chunk.d.ts#HOURS_PER_MONTH
-declare const HOURS_PER_MONTH: number;
+export declare const HOURS_PER_MONTH: number;
 
 ### build/site.chunk.d.ts#KnownPart
-type KnownPart = { [C in PartClass]: KnownPartOf<C>; }[PartClass];
+export type KnownPart = { [C in PartClass]: KnownPartOf<C>; }[PartClass];
 
 ### build/site.chunk.d.ts#KnownPartOf
-type KnownPartOf<C extends PartClass> = Pick<PartOf<C>, "id" | "class" | "name"> & { readonly [K in keyof (typeof PART_CLASSES)[C]]?: FieldValue<(typeof PART_CLASSES)[C][K]> | undefined; };
+export type KnownPartOf<C extends PartClass> = Pick<PartOf<C>, "id" | "class" | "name"> & { readonly [K in keyof (typeof PART_CLASSES)[C]]?: FieldValue<(typeof PART_CLASSES)[C][K]> | undefined; };
 
 ### build/site.chunk.d.ts#MACHINE_COST_MEASURES
-declare const MACHINE_COST_MEASURES: readonly Measure[];
+export declare const MACHINE_COST_MEASURES: readonly Measure[];
 
 ### build/site.chunk.d.ts#MACHINE_MEASURES
-declare const MACHINE_MEASURES: readonly Measure[];
+export declare const MACHINE_MEASURES: readonly Measure[];
 
 ### build/site.chunk.d.ts#Machine
-interface Machine {
+export interface Machine {
   readonly id: string;
   readonly lines: readonly PartLine[];
   readonly work?: readonly WorkLine[] | undefined;
 }
 
 ### build/site.chunk.d.ts#Measure
-interface Measure {
+export interface Measure {
   readonly id: string;
   readonly sentence: string;
   readonly unit: string;
@@ -1170,12 +1170,12 @@ interface Measure {
 }
 
 ### build/site.chunk.d.ts#MeasureOptions
-interface MeasureOptions extends DesignOptions {
+export interface MeasureOptions extends DesignOptions {
   readonly measures?: readonly Measure[];
 }
 
 ### build/site.chunk.d.ts#MeasureResult
-type MeasureResult = {
+export type MeasureResult = {
   readonly ok: true;
   readonly values: readonly MeasureValue[];
 } | {
@@ -1184,7 +1184,7 @@ type MeasureResult = {
 };
 
 ### build/site.chunk.d.ts#MeasureValue
-interface MeasureValue {
+export interface MeasureValue {
   readonly machine: string;
   readonly measure: string;
   readonly unit: string;
@@ -1193,13 +1193,13 @@ interface MeasureValue {
 }
 
 ### build/site.chunk.d.ts#OWNED
-declare const OWNED = "owned";
+export declare const OWNED = "owned";
 
 ### build/site.chunk.d.ts#PARTS_PRICE
-declare const PARTS_PRICE: Expr;
+export declare const PARTS_PRICE: Expr;
 
 ### build/site.chunk.d.ts#PART_CLASSES
-declare const PART_CLASSES: {
+export declare const PART_CLASSES: {
   readonly cpu: {
     readonly socket: {
       readonly kind: "text";
@@ -1439,61 +1439,61 @@ declare const PART_CLASSES: {
 };
 
 ### build/site.chunk.d.ts#PART_CLASS_NAMES
-declare const PART_CLASS_NAMES: readonly PartClass[];
+export declare const PART_CLASS_NAMES: readonly PartClass[];
 
 ### build/site.chunk.d.ts#PRICES
-declare const PRICES = "prices";
+export declare const PRICES = "prices";
 
 ### build/site.chunk.d.ts#PRICES_FORMAT
-declare const PRICES_FORMAT = "prices/1";
+export declare const PRICES_FORMAT = "prices/1";
 
 ### build/site.chunk.d.ts#PRICE_UNIT
-declare const PRICE_UNIT = "USD";
+export declare const PRICE_UNIT = "USD";
 
 ### build/site.chunk.d.ts#PURCHASE
-declare const PURCHASE: Expr;
+export declare const PURCHASE: Expr;
 
 ### build/site.chunk.d.ts#Part
-type Part = { [C in PartClass]: PartOf<C>; }[PartClass];
+export type Part = { [C in PartClass]: PartOf<C>; }[PartClass];
 
 ### build/site.chunk.d.ts#PartClass
-type PartClass = keyof typeof PART_CLASSES;
+export type PartClass = keyof typeof PART_CLASSES;
 
 ### build/site.chunk.d.ts#PartLine
-interface PartLine {
+export interface PartLine {
   readonly part: string;
   readonly count: number;
 }
 
 ### build/site.chunk.d.ts#PartOf
-type PartOf<C extends PartClass> = {
+export type PartOf<C extends PartClass> = {
   readonly id: string;
   readonly class: C;
   readonly name: string;
 } & { readonly [K in keyof (typeof PART_CLASSES)[C]]: FieldValue<(typeof PART_CLASSES)[C][K]>; };
 
 ### build/site.chunk.d.ts#Place
-interface Place {
+export interface Place {
   readonly machine: string;
   readonly circuit: string;
   readonly room: string;
 }
 
 ### build/site.chunk.d.ts#PriceLine
-interface PriceLine {
+export interface PriceLine {
   readonly part: string;
   readonly price: Quantity;
   readonly source?: string;
 }
 
 ### build/site.chunk.d.ts#PriceList
-interface PriceList {
+export interface PriceList {
   readonly format: typeof PRICES_FORMAT;
   readonly prices: readonly PriceLine[];
 }
 
 ### build/site.chunk.d.ts#PriceListResult
-type PriceListResult = {
+export type PriceListResult = {
   readonly ok: true;
   readonly value: PriceList;
 } | {
@@ -1502,19 +1502,19 @@ type PriceListResult = {
 };
 
 ### build/site.chunk.d.ts#ROOM_HEAT
-declare const ROOM_HEAT: Expr;
+export declare const ROOM_HEAT: Expr;
 
 ### build/site.chunk.d.ts#ROOM_IDLE_HEAT
-declare const ROOM_IDLE_HEAT: Expr;
+export declare const ROOM_IDLE_HEAT: Expr;
 
 ### build/site.chunk.d.ts#ROOM_MACHINES
-declare const ROOM_MACHINES: Expr;
+export declare const ROOM_MACHINES: Expr;
 
 ### build/site.chunk.d.ts#ROOM_NOISE
-declare const ROOM_NOISE: Expr;
+export declare const ROOM_NOISE: Expr;
 
 ### build/site.chunk.d.ts#Room
-interface Room {
+export interface Room {
   readonly id: string;
   readonly places: number;
   readonly heatLimit: Quantity;
@@ -1522,13 +1522,13 @@ interface Room {
 }
 
 ### build/site.chunk.d.ts#SITE_COST
-declare const SITE_COST: Expr;
+export declare const SITE_COST: Expr;
 
 ### build/site.chunk.d.ts#SITE_COST_MEASURES
-declare const SITE_COST_MEASURES: readonly SiteMeasure[];
+export declare const SITE_COST_MEASURES: readonly SiteMeasure[];
 
 ### build/site.chunk.d.ts#SITE_FIELDS
-declare const SITE_FIELDS: {
+export declare const SITE_FIELDS: {
   readonly site: {
     readonly price: {
       readonly kind: "amount";
@@ -1574,55 +1574,55 @@ declare const SITE_FIELDS: {
 };
 
 ### build/site.chunk.d.ts#SITE_FORMAT
-declare const SITE_FORMAT = "site/1";
+export declare const SITE_FORMAT = "site/1";
 
 ### build/site.chunk.d.ts#SITE_FREE_MEMORY
-declare const SITE_FREE_MEMORY: Expr;
+export declare const SITE_FREE_MEMORY: Expr;
 
 ### build/site.chunk.d.ts#SITE_FREE_THREADS
-declare const SITE_FREE_THREADS: Expr;
+export declare const SITE_FREE_THREADS: Expr;
 
 ### build/site.chunk.d.ts#SITE_IDLE_COST
-declare const SITE_IDLE_COST: Expr;
+export declare const SITE_IDLE_COST: Expr;
 
 ### build/site.chunk.d.ts#SITE_IDLE_POWER
-declare const SITE_IDLE_POWER: Expr;
+export declare const SITE_IDLE_POWER: Expr;
 
 ### build/site.chunk.d.ts#SITE_KEY
-declare const SITE_KEY = "site";
+export declare const SITE_KEY = "site";
 
 ### build/site.chunk.d.ts#SITE_MEASURES
-declare const SITE_MEASURES: readonly SiteMeasure[];
+export declare const SITE_MEASURES: readonly SiteMeasure[];
 
 ### build/site.chunk.d.ts#SITE_POWER
-declare const SITE_POWER: Expr;
+export declare const SITE_POWER: Expr;
 
 ### build/site.chunk.d.ts#SITE_RULES
-declare const SITE_RULES: readonly SiteRule[];
+export declare const SITE_RULES: readonly SiteRule[];
 
 ### build/site.chunk.d.ts#SITE_RUNNER_SLOTS
-declare const SITE_RUNNER_SLOTS: Expr;
+export declare const SITE_RUNNER_SLOTS: Expr;
 
 ### build/site.chunk.d.ts#SITE_WORK_MEMORY
-declare const SITE_WORK_MEMORY: Expr;
+export declare const SITE_WORK_MEMORY: Expr;
 
 ### build/site.chunk.d.ts#SITE_WORK_THREADS
-declare const SITE_WORK_THREADS: Expr;
+export declare const SITE_WORK_THREADS: Expr;
 
 ### build/site.chunk.d.ts#SLOT_COST
-declare const SLOT_COST: Expr;
+export declare const SLOT_COST: Expr;
 
 ### build/site.chunk.d.ts#STOCK
-declare const STOCK = "stock";
+export declare const STOCK = "stock";
 
 ### build/site.chunk.d.ts#Share
-interface Share {
+export interface Share {
   readonly threads: number;
   readonly memory: number;
 }
 
 ### build/site.chunk.d.ts#Site
-interface Site {
+export interface Site {
   readonly format: typeof SITE_FORMAT;
   readonly price: Quantity;
   readonly circuits: readonly Circuit[];
@@ -1631,10 +1631,10 @@ interface Site {
 }
 
 ### build/site.chunk.d.ts#SiteLevel
-type SiteLevel = "site" | "circuit" | "room";
+export type SiteLevel = "site" | "circuit" | "room";
 
 ### build/site.chunk.d.ts#SiteMeasure
-interface SiteMeasure {
+export interface SiteMeasure {
   readonly id: string;
   readonly sentence: string;
   readonly unit: string;
@@ -1643,7 +1643,7 @@ interface SiteMeasure {
 }
 
 ### build/site.chunk.d.ts#SiteResult
-type SiteResult = {
+export type SiteResult = {
   readonly ok: true;
   readonly value: Site;
 } | {
@@ -1652,7 +1652,7 @@ type SiteResult = {
 };
 
 ### build/site.chunk.d.ts#SiteRule
-interface SiteRule {
+export interface SiteRule {
   readonly id: string;
   readonly sentence: string;
   readonly level: SiteLevel;
@@ -1660,7 +1660,7 @@ interface SiteRule {
 }
 
 ### build/site.chunk.d.ts#SiteTree
-interface SiteTree {
+export interface SiteTree {
   readonly space: Space<string, unknown>;
   readonly circuits: ReadonlyMap<string, string>;
   readonly rooms: ReadonlyMap<string, string>;
@@ -1668,7 +1668,7 @@ interface SiteTree {
 }
 
 ### build/site.chunk.d.ts#SiteTreeResult
-type SiteTreeResult = {
+export type SiteTreeResult = {
   readonly ok: true;
   readonly value: SiteTree;
 } | {
@@ -1677,93 +1677,93 @@ type SiteTreeResult = {
 };
 
 ### build/site.chunk.d.ts#TOTAL_COST
-declare const TOTAL_COST: Expr;
+export declare const TOTAL_COST: Expr;
 
 ### build/site.chunk.d.ts#WORK_KIND
-declare const WORK_KIND = "work";
+export declare const WORK_KIND = "work";
 
 ### build/site.chunk.d.ts#WorkClass
-interface WorkClass extends Share {
+export interface WorkClass extends Share {
   readonly id: string;
   readonly demand?: number;
 }
 
 ### build/site.chunk.d.ts#WorkLine
-interface WorkLine {
+export interface WorkLine {
   readonly class: string;
   readonly count: number;
 }
 
 ### build/site.chunk.d.ts#amountOf
-declare function amountOf(result: Result<unknown>): {
+export declare function amountOf(result: Result<unknown>): {
   readonly value?: number;
   readonly detail?: string;
 };
 
 ### build/site.chunk.d.ts#costVariables
-declare function costVariables(options: CostOptions | undefined, catalog: ReadonlyMap<string, KnownPart>, machines: readonly Machine[]): {
+export declare function costVariables(options: CostOptions | undefined, catalog: ReadonlyMap<string, KnownPart>, machines: readonly Machine[]): {
   readonly problems: readonly string[];
   readonly vars: Readonly<Record<string, unknown>>;
 };
 
 ### build/site.chunk.d.ts#designTree
-declare function designTree(machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, work?: readonly WorkClass[]): DesignTreeResult;
+export declare function designTree(machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, work?: readonly WorkClass[]): DesignTreeResult;
 
 ### build/site.chunk.d.ts#evaluateDesign
-declare function evaluateDesign<T extends {
+export declare function evaluateDesign<T extends {
   readonly program: Expr;
 }>(machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, items: readonly T[], options?: DesignOptions): DesignEvaluation<T>;
 
 ### build/site.chunk.d.ts#fieldSchema
-declare const fieldSchema: (spec: FieldSpec) => z.ZodType;
+export declare const fieldSchema: (spec: FieldSpec) => z.ZodType;
 
 ### build/site.chunk.d.ts#fieldValue
-declare const fieldValue: (spec: FieldSpec, value: unknown) => unknown;
+export declare const fieldValue: (spec: FieldSpec, value: unknown) => unknown;
 
 ### build/site.chunk.d.ts#knownPartSchema
-declare const knownPartSchema: z.ZodType<KnownPart>;
+export declare const knownPartSchema: z.ZodType<KnownPart>;
 
 ### build/site.chunk.d.ts#lineRecord
-declare function lineRecord(part: KnownPart, count: number): Readonly<Record<string, unknown>>;
+export declare function lineRecord(part: KnownPart, count: number): Readonly<Record<string, unknown>>;
 
 ### build/site.chunk.d.ts#machineSchema
-declare const machineSchema: z.ZodType<Machine>;
+export declare const machineSchema: z.ZodType<Machine>;
 
 ### build/site.chunk.d.ts#measureDesign
-declare function measureDesign(machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, options?: MeasureOptions): MeasureResult;
+export declare function measureDesign(machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, options?: MeasureOptions): MeasureResult;
 
 ### build/site.chunk.d.ts#partSchema
-declare const partSchema: z.ZodType<Part>;
+export declare const partSchema: z.ZodType<Part>;
 
 ### build/site.chunk.d.ts#priceListSchema
-declare const priceListSchema: z.ZodType<PriceList>;
+export declare const priceListSchema: z.ZodType<PriceList>;
 
 ### build/site.chunk.d.ts#readCatalog
-declare function readCatalog(values: readonly unknown[]): CatalogResult;
+export declare function readCatalog(values: readonly unknown[]): CatalogResult;
 
 ### build/site.chunk.d.ts#readKnownCatalog
-declare function readKnownCatalog(values: readonly unknown[]): CatalogResult<KnownPart>;
+export declare function readKnownCatalog(values: readonly unknown[]): CatalogResult<KnownPart>;
 
 ### build/site.chunk.d.ts#readPrices
-declare function readPrices(value: unknown): PriceListResult;
+export declare function readPrices(value: unknown): PriceListResult;
 
 ### build/site.chunk.d.ts#readSite
-declare function readSite(value: unknown): SiteResult;
+export declare function readSite(value: unknown): SiteResult;
 
 ### build/site.chunk.d.ts#siteSchema
-declare const siteSchema: z.ZodType<Site>;
+export declare const siteSchema: z.ZodType<Site>;
 
 ### build/site.chunk.d.ts#siteTree
-declare function siteTree(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, work?: readonly WorkClass[]): SiteTreeResult;
+export declare function siteTree(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, work?: readonly WorkClass[]): SiteTreeResult;
 
 ### build/site.chunk.d.ts#siteWorkMeasures
-declare function siteWorkMeasures(classes: readonly WorkClass[]): readonly SiteMeasure[];
+export declare function siteWorkMeasures(classes: readonly WorkClass[]): readonly SiteMeasure[];
 
 ### build/site.chunk.d.ts#siteWorkRules
-declare function siteWorkRules(classes: readonly WorkClass[]): readonly SiteRule[];
+export declare function siteWorkRules(classes: readonly WorkClass[]): readonly SiteRule[];
 
 ### build/site.chunk.d.ts#workMeasures
-declare function workMeasures(classes: readonly WorkClass[]): readonly Measure[];
+export declare function workMeasures(classes: readonly WorkClass[]): readonly Measure[];
 
 ### build/site.chunk.d.ts#workRecord
-declare function workRecord(work: WorkClass, count: number): Readonly<Record<string, unknown>>;
+export declare function workRecord(work: WorkClass, count: number): Readonly<Record<string, unknown>>;
