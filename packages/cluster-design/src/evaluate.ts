@@ -5,7 +5,7 @@ import { evaluate, type Expr, type Result } from "@mark1russell7/vex";
 import { costVariables } from "./cost.ts";
 import { BoolDomain, NumDomain, TextDomain } from "@mark1russell7/vex-domains";
 import { designTree, type Machine } from "./machine.ts";
-import type { Part } from "./parts.ts";
+import type { KnownPart } from "./parts.ts";
 import { variablesOf, type DesignOptions } from "./variables.ts";
 
 export { DEFAULT_JOB, DEFAULT_PSU_LOAD, DEFAULT_RESERVE, type DesignOptions, type Share, type WorkClass } from "./variables.ts";
@@ -35,7 +35,7 @@ const DOMAINS = [NumDomain, BoolDomain, TextDomain];
  */
 export function evaluateDesign<T extends { readonly program: Expr }>(
   machines: readonly Machine[],
-  catalog: ReadonlyMap<string, Part>,
+  catalog: ReadonlyMap<string, KnownPart>,
   items: readonly T[],
   options: DesignOptions = {},
 ): DesignEvaluation<T> {

@@ -5,7 +5,7 @@ import { uniformDouble } from "@mark1russell7/rigor-testkit/arbitrary";
 import { describe, expect, it } from "vitest";
 import { checkDesign, overall, verdictOf, type Finding } from "./check.ts";
 import { designTree, type Machine } from "./machine.ts";
-import { PART_CLASSES, PART_CLASS_NAMES, readCatalog, type Part } from "./parts.ts";
+import { PART_CLASSES, PART_CLASS_NAMES, readCatalog, readKnownCatalog, type KnownPart, type Part } from "./parts.ts";
 import { FIT_RULES } from "./rules.ts";
 import { SAMPLE_MACHINE, SAMPLE_PARTS } from "./sample.ts";
 
@@ -48,6 +48,14 @@ describe("the fit rules", () => {
     ["ram-2x16", "ram-ddr4", { "memory-type": "breaks" }],
   ])("find the rule that the part %s breaks when %s replaces it", (from, to, broken) => {
     expect(notFitting(findingsOf([swap(from, to)]))).toEqual(broken);
+  });
+
+  it("find a laptop module in a desktop board, and a desktop module in a laptop board", () => {
+    const withForms = (module: "dimm" | "so-dimm", slots: "dimm" | "so-dimm"): ReadonlyMap<string, Part> =>
+      catalogOf(SAMPLE_PARTS.map((part) => (part.class === "memory" ? { ...part, formFactor: module } : part.class === "board" ? { ...part, memoryFormFactor: slots } : part)));
+    expect(notFitting(findingsOf([SAMPLE_MACHINE], withForms("so-dimm", "dimm")))).toEqual({ "memory-form": "breaks" });
+    expect(notFitting(findingsOf([SAMPLE_MACHINE], withForms("dimm", "so-dimm")))).toEqual({ "memory-form": "breaks" });
+    expect(notFitting(findingsOf([SAMPLE_MACHINE], withForms("so-dimm", "so-dimm")))).toEqual({});
   });
 
   it("find a graphics card that is longer than the case", () => {
@@ -100,6 +108,44 @@ describe("the fit rules", () => {
     const lines = SAMPLE_MACHINE.lines.filter((line) => !["cpu-a", "cooler-a", "ram-2x16"].includes(line.part));
     const broken = notFitting(findingsOf([withLines("empty", lines)]));
     expect(broken).toMatchObject({ "cpu-count": "breaks", "memory-count": "breaks" });
+  });
+});
+
+describe("a catalog with absent fields", () => {
+  const known = (parts: readonly unknown[]): ReadonlyMap<string, KnownPart> => {
+    const read = readKnownCatalog(parts);
+    if (!read.ok) throw new Error(read.problems.join(" "));
+    return read.value;
+  };
+  const verdicts = (catalog: ReadonlyMap<string, KnownPart>): Record<string, string> => {
+    const result = checkDesign([SAMPLE_MACHINE], catalog);
+    if (!result.ok) throw new Error(result.problems.join(" "));
+    return notFitting(result.findings);
+  };
+
+  it("gives the same findings as a full catalog when no field is absent", () => {
+    expect(verdicts(known(SAMPLE_PARTS))).toEqual({});
+  });
+
+  it("gives no read, and not a pass, for each rule that reads an absent field", () => {
+    const without = (id: string, field: string): Record<string, string> =>
+      verdicts(known(SAMPLE_PARTS.map((part) => (part.id === id ? Object.fromEntries(Object.entries(part).filter(([name]) => name !== field)) : part))));
+    expect(without("ram-2x16", "formFactor")).toEqual({ "memory-form": "unread" });
+    expect(without("board-a", "memoryFormFactor")).toEqual({ "memory-form": "unread" });
+    expect(without("board-a", "maxMemory")).toEqual({ "memory-size": "unread" });
+    expect(without("cpu-a", "socket")).toEqual({ "cpu-socket": "unread" });
+    expect(without("case-a", "boardFormFactors")).toEqual({ "board-in-case": "unread" });
+    expect(without("fan-120", "power")).toEqual({ "idle-power": "unread", "psu-load": "unread" });
+  });
+
+  it("refuses a field with a value that is not valid, a field of no class, and an id on two parts", () => {
+    const stick = { id: "a", class: "memory", name: "Stick" };
+    expect(readKnownCatalog([stick]).ok).toBe(true);
+    expect(readKnownCatalog([{ ...stick, formFactor: "udimm" }])).toMatchObject({ ok: false, problems: [expect.stringContaining("formFactor")] });
+    expect(readKnownCatalog([{ ...stick, speed: 3200 }]).ok).toBe(false);
+    expect(readKnownCatalog([{ id: "a", class: "memory" }]).ok).toBe(false);
+    expect(readKnownCatalog([stick, stick])).toEqual({ ok: false, problems: ["The id a is on two parts."] });
+    expect(readCatalog([stick]).ok).toBe(false);
   });
 });
 

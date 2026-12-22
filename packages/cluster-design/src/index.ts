@@ -9,6 +9,7 @@
  * The programs of backup power give the minutes and the charges of each battery of a site, and the rank of each battery.
  */
 export * from "./parts.ts";
+export * from "./typed-part.ts";
 export * from "./machine.ts";
 export * from "./formulas.ts";
 export * from "./rules.ts";

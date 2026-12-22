@@ -4,7 +4,7 @@
  */
 import { valueIn } from "@mark1russell7/quantity";
 import type { Machine } from "./machine.ts";
-import { PART_CLASSES, type FieldSpec, type Part } from "./parts.ts";
+import { PART_CLASSES, type FieldSpec, type KnownPart } from "./parts.ts";
 import type { WorkClass } from "./variables.ts";
 
 /** The kind of the record of a work line in the tree. Its class is also `work`, so a test of a part class gives false for it. */
@@ -17,11 +17,15 @@ export const fieldValue = (spec: FieldSpec, value: unknown): unknown =>
 /**
  * This function gives the record of a part line in the tree. The record has the kind `line`, the class, the count and
  * each field of the part. An amount becomes a number in the unit that its field spec names, with an exact conversion.
+ * A field that is not known is not in the record, so a program that reads it gives an error value.
  */
-export function lineRecord(part: Part, count: number): Readonly<Record<string, unknown>> {
+export function lineRecord(part: KnownPart, count: number): Readonly<Record<string, unknown>> {
   const fields: Readonly<Record<string, FieldSpec>> = PART_CLASSES[part.class];
   const record: Record<string, unknown> = { kind: "line", part: part.id, class: part.class, count };
-  for (const [name, spec] of Object.entries(fields)) record[name] = fieldValue(spec, (part as unknown as Record<string, unknown>)[name]);
+  for (const [name, spec] of Object.entries(fields)) {
+    const value = (part as unknown as Record<string, unknown>)[name];
+    if (value !== undefined) record[name] = fieldValue(spec, value);
+  }
   return record;
 }
 
@@ -42,7 +46,7 @@ export function addLines(
   tree: { readonly records: Record<string, unknown>; readonly parents: Record<string, string | null> },
   key: string,
   machine: Machine,
-  catalog: ReadonlyMap<string, Part>,
+  catalog: ReadonlyMap<string, KnownPart>,
   classes: ReadonlyMap<string, WorkClass>,
   problems: string[],
 ): void {
