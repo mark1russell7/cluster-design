@@ -1,0 +1,7 @@
+# @mark1russell7/cluster-design
+
+## 0.6.0
+
+### Minor Changes
+
+- dc35ee1: A board has the form of its memory slots, and a memory kit has the form of its module. The rule `memory-form` refuses a laptop module in a desktop board. The schema `knownPartSchema` reads a part with unknown fields, and the function `readTypedPart` reads one typed line, such as "2x 16 GB DDR5". Breaking: a board and a memory kit need the new field.
