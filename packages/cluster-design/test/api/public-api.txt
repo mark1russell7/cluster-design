@@ -6,341 +6,344 @@
 
 ## . (build/index.d.ts): names
 
-BACKUP_CEILING_HIGH: build/index.d.ts#BACKUP_CEILING_HIGH
-BACKUP_CEILING_LOW: build/index.d.ts#BACKUP_CEILING_LOW
-BACKUP_CHARGE: build/index.d.ts#BACKUP_CHARGE
-BACKUP_CHARGES: build/index.d.ts#BACKUP_CHARGES
-BACKUP_CHARGES_CEILING: build/index.d.ts#BACKUP_CHARGES_CEILING
-BACKUP_FORMAT: build/index.d.ts#BACKUP_FORMAT
-BACKUP_LIMIT: build/index.d.ts#BACKUP_LIMIT
-BACKUP_LOAD_HIGH: build/index.d.ts#BACKUP_LOAD_HIGH
-BACKUP_LOAD_LOW: build/index.d.ts#BACKUP_LOAD_LOW
-BACKUP_MEASURES: build/index.d.ts#BACKUP_MEASURES
-BACKUP_MINUTES_HIGH: build/index.d.ts#BACKUP_MINUTES_HIGH
-BACKUP_MINUTES_LOW: build/index.d.ts#BACKUP_MINUTES_LOW
-BACKUP_PLUGS: build/index.d.ts#BACKUP_PLUGS
-BACKUP_PRICE_PER_CHARGE: build/index.d.ts#BACKUP_PRICE_PER_CHARGE
-BACKUP_PRICE_PER_MINUTE: build/index.d.ts#BACKUP_PRICE_PER_MINUTE
-BACKUP_RANK_BY_CHARGES: build/index.d.ts#BACKUP_RANK_BY_CHARGES
-BACKUP_RANK_BY_MINUTES: build/index.d.ts#BACKUP_RANK_BY_MINUTES
-BACKUP_RULES: build/index.d.ts#BACKUP_RULES
-BUSY: build/site.chunk.d.ts#BUSY
-Backup: build/index.d.ts#Backup
-BackupCheckOptions: build/index.d.ts#BackupCheckOptions
-BackupCheckResult: build/index.d.ts#BackupCheckResult
-BackupEvaluation: build/index.d.ts#BackupEvaluation
-BackupEvaluationResult: build/index.d.ts#BackupEvaluationResult
-BackupFinding: build/index.d.ts#BackupFinding
-BackupLoad: build/index.d.ts#BackupLoad
-BackupMeasure: build/index.d.ts#BackupMeasure
-BackupMeasureOptions: build/index.d.ts#BackupMeasureOptions
-BackupMeasureResult: build/index.d.ts#BackupMeasureResult
-BackupMeasureValue: build/index.d.ts#BackupMeasureValue
-BackupOptions: build/index.d.ts#BackupOptions
-BackupResult: build/index.d.ts#BackupResult
-BackupRule: build/index.d.ts#BackupRule
-BackupSource: build/index.d.ts#BackupSource
-BackupSpaceResult: build/index.d.ts#BackupSpaceResult
-Basis: build/index.d.ts#Basis
-BatteryCapacity: build/index.d.ts#BatteryCapacity
-CIRCUIT_CURRENT: build/site.chunk.d.ts#CIRCUIT_CURRENT
-CIRCUIT_IDLE_LOAD: build/site.chunk.d.ts#CIRCUIT_IDLE_LOAD
-CIRCUIT_LIMIT: build/site.chunk.d.ts#CIRCUIT_LIMIT
-CIRCUIT_LOAD: build/site.chunk.d.ts#CIRCUIT_LOAD
-CIRCUIT_PLUGS: build/site.chunk.d.ts#CIRCUIT_PLUGS
-CLUSTER_KEY: build/site.chunk.d.ts#CLUSTER_KEY
+BACKUP_CEILING_HIGH: .#BACKUP_CEILING_HIGH
+BACKUP_CEILING_LOW: .#BACKUP_CEILING_LOW
+BACKUP_CHARGE: .#BACKUP_CHARGE
+BACKUP_CHARGES: .#BACKUP_CHARGES
+BACKUP_CHARGES_CEILING: .#BACKUP_CHARGES_CEILING
+BACKUP_FORMAT: .#BACKUP_FORMAT
+BACKUP_LIMIT: .#BACKUP_LIMIT
+BACKUP_LOAD_HIGH: .#BACKUP_LOAD_HIGH
+BACKUP_LOAD_LOW: .#BACKUP_LOAD_LOW
+BACKUP_MEASURES: .#BACKUP_MEASURES
+BACKUP_MINUTES_HIGH: .#BACKUP_MINUTES_HIGH
+BACKUP_MINUTES_LOW: .#BACKUP_MINUTES_LOW
+BACKUP_PLUGS: .#BACKUP_PLUGS
+BACKUP_PRICE_PER_CHARGE: .#BACKUP_PRICE_PER_CHARGE
+BACKUP_PRICE_PER_MINUTE: .#BACKUP_PRICE_PER_MINUTE
+BACKUP_RANK_BY_CHARGES: .#BACKUP_RANK_BY_CHARGES
+BACKUP_RANK_BY_MINUTES: .#BACKUP_RANK_BY_MINUTES
+BACKUP_RULES: .#BACKUP_RULES
+BUSY: .#BUSY
+Backup: .#Backup
+BackupCheckOptions: .#BackupCheckOptions
+BackupCheckResult: .#BackupCheckResult
+BackupEvaluation: .#BackupEvaluation
+BackupEvaluationResult: .#BackupEvaluationResult
+BackupFinding: .#BackupFinding
+BackupLoad: .#BackupLoad
+BackupMeasure: .#BackupMeasure
+BackupMeasureOptions: .#BackupMeasureOptions
+BackupMeasureResult: .#BackupMeasureResult
+BackupMeasureValue: .#BackupMeasureValue
+BackupOptions: .#BackupOptions
+BackupResult: .#BackupResult
+BackupRule: .#BackupRule
+BackupSource: .#BackupSource
+BackupSpaceResult: .#BackupSpaceResult
+Basis: .#Basis
+BatteryCapacity: .#BatteryCapacity
+CIRCUIT_CURRENT: .#CIRCUIT_CURRENT
+CIRCUIT_IDLE_LOAD: .#CIRCUIT_IDLE_LOAD
+CIRCUIT_LIMIT: .#CIRCUIT_LIMIT
+CIRCUIT_LOAD: .#CIRCUIT_LOAD
+CIRCUIT_PLUGS: .#CIRCUIT_PLUGS
+CLUSTER_KEY: .#CLUSTER_KEY
 CONTINUOUS_LOAD: @mark1russell7/electrical#CONTINUOUS_LOAD (external)
-COPIES_STAGE: build/index.d.ts#COPIES_STAGE
-CORES: build/index.d.ts#CORES
-COUNT_PARAM: build/index.d.ts#COUNT_PARAM
-CalibratedSource: build/index.d.ts#CalibratedSource
-CatalogResult: build/site.chunk.d.ts#CatalogResult
-CheckOptions: build/index.d.ts#CheckOptions
-CheckResult: build/index.d.ts#CheckResult
-Circuit: build/site.chunk.d.ts#Circuit
-CopiesLimit: build/index.d.ts#CopiesLimit
-CostOptions: build/site.chunk.d.ts#CostOptions
-CountRange: build/index.d.ts#CountRange
-DEFAULT_BUSY: build/site.chunk.d.ts#DEFAULT_BUSY
+COPIES_STAGE: .#COPIES_STAGE
+CORES: .#CORES
+COUNT_PARAM: .#COUNT_PARAM
+CalibratedSource: .#CalibratedSource
+CatalogResult: .#CatalogResult
+CheckOptions: .#CheckOptions
+CheckResult: .#CheckResult
+Circuit: .#Circuit
+CopiesLimit: .#CopiesLimit
+CostOptions: .#CostOptions
+CountRange: .#CountRange
+DEFAULT_BUSY: .#DEFAULT_BUSY
 DEFAULT_CONTINUOUS_LOAD: @mark1russell7/electrical#DEFAULT_CONTINUOUS_LOAD (external)
-DEFAULT_CONTINUOUS_SHARE: build/index.d.ts#DEFAULT_CONTINUOUS_SHARE
-DEFAULT_COPIES: build/index.d.ts#DEFAULT_COPIES
-DEFAULT_HORIZON: build/site.chunk.d.ts#DEFAULT_HORIZON
-DEFAULT_JOB: build/site.chunk.d.ts#DEFAULT_JOB
-DEFAULT_PSU_LOAD: build/site.chunk.d.ts#DEFAULT_PSU_LOAD
-DEFAULT_RESERVE: build/site.chunk.d.ts#DEFAULT_RESERVE
-DEFAULT_SLOTS: build/index.d.ts#DEFAULT_SLOTS
-DESIGN_ENGINE: build/index.d.ts#DESIGN_ENGINE
-DESIGN_OBJECTIVES: build/index.d.ts#DESIGN_OBJECTIVES
-DESIGN_SPACE_VERSION: build/index.d.ts#DESIGN_SPACE_VERSION
-DESIGN_SWEEP_EVALUATOR: build/index.d.ts#DESIGN_SWEEP_EVALUATOR
-DerivedConstraint: build/index.d.ts#DerivedConstraint
-Design: build/index.d.ts#Design
-DesignCheckOptions: build/index.d.ts#DesignCheckOptions
-DesignEvaluation: build/site.chunk.d.ts#DesignEvaluation
-DesignEvolution: build/index.d.ts#DesignEvolution
-DesignEvolveOptions: build/index.d.ts#DesignEvolveOptions
-DesignInput: build/index.d.ts#DesignInput
-DesignObjective: build/index.d.ts#DesignObjective
-type DesignOptions: build/site.chunk.d.ts#DesignOptions
-DesignSearchOptions: build/index.d.ts#DesignSearchOptions
-DesignSpace: build/index.d.ts#DesignSpace
-DesignSpaceOptions: build/index.d.ts#DesignSpaceOptions
-DesignSweep: build/index.d.ts#DesignSweep
-DesignSweepOptions: build/index.d.ts#DesignSweepOptions
-DesignTree: build/site.chunk.d.ts#DesignTree
-DesignTreeResult: build/site.chunk.d.ts#DesignTreeResult
-DesignVerdict: build/index.d.ts#DesignVerdict
-ENERGY_COST: build/site.chunk.d.ts#ENERGY_COST
-ENERGY_FROM_CAPACITY: build/index.d.ts#ENERGY_FROM_CAPACITY
-Evaluation: build/site.chunk.d.ts#Evaluation
-Exclusion: build/index.d.ts#Exclusion
-FIT_RULES: build/index.d.ts#FIT_RULES
-FREE_MEMORY: build/index.d.ts#FREE_MEMORY
-FREE_THREADS: build/index.d.ts#FREE_THREADS
-FieldSpec: build/site.chunk.d.ts#FieldSpec
-FieldValue: build/site.chunk.d.ts#FieldValue
-Finding: build/index.d.ts#Finding
-FitRule: build/index.d.ts#FitRule
-FreeCounts: build/index.d.ts#FreeCounts
-HORIZON: build/site.chunk.d.ts#HORIZON
-HOURS_PER_MONTH: build/site.chunk.d.ts#HOURS_PER_MONTH
-IDLE_DRAW: build/index.d.ts#IDLE_DRAW
-JOB_MEMORY: build/index.d.ts#JOB_MEMORY
-JOB_THREADS: build/index.d.ts#JOB_THREADS
-KnownPart: build/site.chunk.d.ts#KnownPart
-KnownPartOf: build/site.chunk.d.ts#KnownPartOf
-MACHINE_COST_MEASURES: build/site.chunk.d.ts#MACHINE_COST_MEASURES
-MACHINE_MEASURES: build/site.chunk.d.ts#MACHINE_MEASURES
-MEMORY: build/index.d.ts#MEMORY
-MINUTES_PER_HOUR: build/index.d.ts#MINUTES_PER_HOUR
-Machine: build/site.chunk.d.ts#Machine
-Measure: build/site.chunk.d.ts#Measure
-MeasureOptions: build/site.chunk.d.ts#MeasureOptions
-MeasureResult: build/site.chunk.d.ts#MeasureResult
-MeasureValue: build/site.chunk.d.ts#MeasureValue
-NOISE: build/index.d.ts#NOISE
-NOISE_ENERGY: build/index.d.ts#NOISE_ENERGY
-NOISY_CLASSES: build/index.d.ts#NOISY_CLASSES
-OTHER_PART_KINDS: build/index.d.ts#OTHER_PART_KINDS
-OWNED: build/site.chunk.d.ts#OWNED
-OWN_USE_FROM_POINTS: build/index.d.ts#OWN_USE_FROM_POINTS
-Outcome: build/index.d.ts#Outcome
-PARTS_PRICE: build/site.chunk.d.ts#PARTS_PRICE
-PART_CLASSES: build/site.chunk.d.ts#PART_CLASSES
-PART_CLASS_NAMES: build/site.chunk.d.ts#PART_CLASS_NAMES
-PLACEMENTS: build/index.d.ts#PLACEMENTS
-PLACEMENT_STAGE: build/index.d.ts#PLACEMENT_STAGE
-POWERED_CLASSES: build/index.d.ts#POWERED_CLASSES
-POWER_DRAW: build/index.d.ts#POWER_DRAW
-POWER_LIMIT: build/index.d.ts#POWER_LIMIT
-POWER_OUTPUT: build/index.d.ts#POWER_OUTPUT
-PRICES: build/site.chunk.d.ts#PRICES
-PRICES_FORMAT: build/site.chunk.d.ts#PRICES_FORMAT
-PRICE_UNIT: build/site.chunk.d.ts#PRICE_UNIT
-PSU_LOAD: build/index.d.ts#PSU_LOAD
-PURCHASE: build/site.chunk.d.ts#PURCHASE
-Part: build/site.chunk.d.ts#Part
-PartClass: build/site.chunk.d.ts#PartClass
-PartLine: build/site.chunk.d.ts#PartLine
-PartOf: build/site.chunk.d.ts#PartOf
-Place: build/site.chunk.d.ts#Place
-Placement: build/index.d.ts#Placement
-PriceLine: build/site.chunk.d.ts#PriceLine
-PriceList: build/site.chunk.d.ts#PriceList
-PriceListResult: build/site.chunk.d.ts#PriceListResult
-RESERVE_MEMORY: build/index.d.ts#RESERVE_MEMORY
-RESERVE_THREADS: build/index.d.ts#RESERVE_THREADS
-ROOM_HEAT: build/site.chunk.d.ts#ROOM_HEAT
-ROOM_IDLE_HEAT: build/site.chunk.d.ts#ROOM_IDLE_HEAT
-ROOM_MACHINES: build/site.chunk.d.ts#ROOM_MACHINES
-ROOM_NOISE: build/site.chunk.d.ts#ROOM_NOISE
-RUNNER_SLOTS: build/index.d.ts#RUNNER_SLOTS
-Room: build/site.chunk.d.ts#Room
-RuntimePoint: build/index.d.ts#RuntimePoint
-SITE_COST: build/site.chunk.d.ts#SITE_COST
-SITE_COST_MEASURES: build/site.chunk.d.ts#SITE_COST_MEASURES
-SITE_FIELDS: build/site.chunk.d.ts#SITE_FIELDS
-SITE_FORMAT: build/site.chunk.d.ts#SITE_FORMAT
-SITE_FREE_MEMORY: build/site.chunk.d.ts#SITE_FREE_MEMORY
-SITE_FREE_THREADS: build/site.chunk.d.ts#SITE_FREE_THREADS
-SITE_IDLE_COST: build/site.chunk.d.ts#SITE_IDLE_COST
-SITE_IDLE_POWER: build/site.chunk.d.ts#SITE_IDLE_POWER
-SITE_KEY: build/site.chunk.d.ts#SITE_KEY
-SITE_MEASURES: build/site.chunk.d.ts#SITE_MEASURES
-SITE_POWER: build/site.chunk.d.ts#SITE_POWER
-SITE_RULES: build/site.chunk.d.ts#SITE_RULES
-SITE_RUNNER_SLOTS: build/site.chunk.d.ts#SITE_RUNNER_SLOTS
-SITE_WORK_MEMORY: build/site.chunk.d.ts#SITE_WORK_MEMORY
-SITE_WORK_THREADS: build/site.chunk.d.ts#SITE_WORK_THREADS
-SLOT_COST: build/site.chunk.d.ts#SLOT_COST
-SOURCE_LOAD_LOW: build/index.d.ts#SOURCE_LOAD_LOW
-STOCK: build/site.chunk.d.ts#STOCK
-STORAGE: build/index.d.ts#STORAGE
-type Share: build/site.chunk.d.ts#Share
-Site: build/site.chunk.d.ts#Site
-SiteCheckOptions: build/index.d.ts#SiteCheckOptions
-SiteCheckResult: build/index.d.ts#SiteCheckResult
-SiteEvaluation: build/index.d.ts#SiteEvaluation
-SiteEvaluationResult: build/index.d.ts#SiteEvaluationResult
-SiteFinding: build/index.d.ts#SiteFinding
-SiteLevel: build/site.chunk.d.ts#SiteLevel
-SiteMeasure: build/site.chunk.d.ts#SiteMeasure
-SiteMeasureOptions: build/index.d.ts#SiteMeasureOptions
-SiteMeasureResult: build/index.d.ts#SiteMeasureResult
-SiteMeasureValue: build/index.d.ts#SiteMeasureValue
-SiteOptions: build/index.d.ts#SiteOptions
-SiteResult: build/site.chunk.d.ts#SiteResult
-SiteRule: build/site.chunk.d.ts#SiteRule
-SiteTree: build/site.chunk.d.ts#SiteTree
-SiteTreeResult: build/site.chunk.d.ts#SiteTreeResult
-Slot: build/index.d.ts#Slot
-SplitRange: build/index.d.ts#SplitRange
-SplitStage: build/index.d.ts#SplitStage
-StageSlot: build/index.d.ts#StageSlot
-THREADS: build/index.d.ts#THREADS
-TOTAL_COST: build/site.chunk.d.ts#TOTAL_COST
-TYPED_PART_LENGTH: build/index.d.ts#TYPED_PART_LENGTH
-TypedPart: build/index.d.ts#TypedPart
-TypedPartKind: build/index.d.ts#TypedPartKind
-TypedPartValue: build/index.d.ts#TypedPartValue
-USABLE_FROM_POINTS: build/index.d.ts#USABLE_FROM_POINTS
-Verdict: build/index.d.ts#Verdict
-WALL_IDLE_POWER: build/index.d.ts#WALL_IDLE_POWER
-WALL_POWER: build/index.d.ts#WALL_POWER
-WORK_KIND: build/site.chunk.d.ts#WORK_KIND
-WORK_MEMORY: build/index.d.ts#WORK_MEMORY
-WORK_STAGE_PREFIX: build/index.d.ts#WORK_STAGE_PREFIX
-WORK_THREADS: build/index.d.ts#WORK_THREADS
-type WorkClass: build/site.chunk.d.ts#WorkClass
-WorkLine: build/site.chunk.d.ts#WorkLine
-amountOf: build/site.chunk.d.ts#amountOf
-backupSchema: build/index.d.ts#backupSchema
-backupSpace: build/index.d.ts#backupSpace
-checkBackup: build/index.d.ts#checkBackup
-checkDesign: build/index.d.ts#checkDesign
-checkDesignConfig: build/index.d.ts#checkDesignConfig
-checkSite: build/index.d.ts#checkSite
-costVariables: build/site.chunk.d.ts#costVariables
-designOf: build/index.d.ts#designOf
-designSpace: build/index.d.ts#designSpace
-designTree: build/site.chunk.d.ts#designTree
-detailOf: build/index.d.ts#detailOf
-evaluateBackup: build/index.d.ts#evaluateBackup
-evaluateDesign: build/site.chunk.d.ts#evaluateDesign
-evaluateSite: build/index.d.ts#evaluateSite
-evolveDesigns: build/index.d.ts#evolveDesigns
-fieldSchema: build/site.chunk.d.ts#fieldSchema
-fieldValue: build/site.chunk.d.ts#fieldValue
-freeCounts: build/index.d.ts#freeCounts
-knownPartSchema: build/site.chunk.d.ts#knownPartSchema
-levelOf: build/index.d.ts#levelOf
-lineRecord: build/site.chunk.d.ts#lineRecord
-machineSchema: build/site.chunk.d.ts#machineSchema
-measureBackup: build/index.d.ts#measureBackup
-measureDesign: build/site.chunk.d.ts#measureDesign
-measureSite: build/index.d.ts#measureSite
-overall: build/index.d.ts#overall
-partSchema: build/site.chunk.d.ts#partSchema
-placeMachines: build/index.d.ts#placeMachines
-priceListSchema: build/site.chunk.d.ts#priceListSchema
-readBackup: build/index.d.ts#readBackup
-readCatalog: build/site.chunk.d.ts#readCatalog
-readKnownCatalog: build/site.chunk.d.ts#readKnownCatalog
-readPrices: build/site.chunk.d.ts#readPrices
-readSite: build/site.chunk.d.ts#readSite
-readTypedPart: build/index.d.ts#readTypedPart
-siteSchema: build/site.chunk.d.ts#siteSchema
-siteTree: build/site.chunk.d.ts#siteTree
-siteWorkMeasures: build/site.chunk.d.ts#siteWorkMeasures
-siteWorkRules: build/site.chunk.d.ts#siteWorkRules
-sweepDesigns: build/index.d.ts#sweepDesigns
-unitsInFree: build/index.d.ts#unitsInFree
-verdictOf: build/index.d.ts#verdictOf
-withSpaceWork: build/index.d.ts#withSpaceWork
-workCapacity: build/index.d.ts#workCapacity
-workMeasures: build/site.chunk.d.ts#workMeasures
-workObjectives: build/index.d.ts#workObjectives
-workRecord: build/site.chunk.d.ts#workRecord
-workStage: build/index.d.ts#workStage
-workUnits: build/index.d.ts#workUnits
+DEFAULT_CONTINUOUS_SHARE: .#DEFAULT_CONTINUOUS_SHARE
+DEFAULT_COPIES: .#DEFAULT_COPIES
+DEFAULT_HORIZON: .#DEFAULT_HORIZON
+DEFAULT_JOB: .#DEFAULT_JOB
+DEFAULT_PSU_LOAD: .#DEFAULT_PSU_LOAD
+DEFAULT_RESERVE: .#DEFAULT_RESERVE
+DEFAULT_SLOTS: .#DEFAULT_SLOTS
+DESIGN_ENGINE: .#DESIGN_ENGINE
+DESIGN_OBJECTIVES: .#DESIGN_OBJECTIVES
+DESIGN_SPACE_VERSION: .#DESIGN_SPACE_VERSION
+DESIGN_SWEEP_EVALUATOR: .#DESIGN_SWEEP_EVALUATOR
+DerivedConstraint: .#DerivedConstraint
+Design: .#Design
+DesignCheckOptions: .#DesignCheckOptions
+DesignEvaluation: .#DesignEvaluation
+DesignEvolution: .#DesignEvolution
+DesignEvolveOptions: .#DesignEvolveOptions
+DesignInput: .#DesignInput
+DesignObjective: .#DesignObjective
+type DesignOptions: .#DesignOptions
+DesignSearchOptions: .#DesignSearchOptions
+DesignSpace: .#DesignSpace
+DesignSpaceOptions: .#DesignSpaceOptions
+DesignSweep: .#DesignSweep
+DesignSweepOptions: .#DesignSweepOptions
+DesignTree: .#DesignTree
+DesignTreeResult: .#DesignTreeResult
+DesignVerdict: .#DesignVerdict
+ENERGY_COST: .#ENERGY_COST
+ENERGY_FROM_CAPACITY: .#ENERGY_FROM_CAPACITY
+Evaluation: .#Evaluation
+Exclusion: .#Exclusion
+FIT_RULES: .#FIT_RULES
+FREE_MEMORY: .#FREE_MEMORY
+FREE_THREADS: .#FREE_THREADS
+FieldSpec: .#FieldSpec
+FieldValue: .#FieldValue
+Finding: .#Finding
+FitRule: .#FitRule
+FreeCounts: .#FreeCounts
+HORIZON: .#HORIZON
+HOURS_PER_MONTH: .#HOURS_PER_MONTH
+IDLE_DRAW: .#IDLE_DRAW
+JOB_MEMORY: .#JOB_MEMORY
+JOB_THREADS: .#JOB_THREADS
+KnownPart: .#KnownPart
+KnownPartOf: .#KnownPartOf
+MACHINE_COST_MEASURES: .#MACHINE_COST_MEASURES
+MACHINE_MEASURES: .#MACHINE_MEASURES
+MEMORY: .#MEMORY
+MINUTES_PER_HOUR: .#MINUTES_PER_HOUR
+Machine: .#Machine
+Measure: .#Measure
+MeasureOptions: .#MeasureOptions
+MeasureResult: .#MeasureResult
+MeasureValue: .#MeasureValue
+NOISE: .#NOISE
+NOISE_ENERGY: .#NOISE_ENERGY
+NOISY_CLASSES: .#NOISY_CLASSES
+OTHER_PART_KINDS: .#OTHER_PART_KINDS
+OWNED: .#OWNED
+OWN_USE_FROM_POINTS: .#OWN_USE_FROM_POINTS
+Outcome: .#Outcome
+PARTS_PRICE: .#PARTS_PRICE
+PART_CLASSES: .#PART_CLASSES
+PART_CLASS_NAMES: .#PART_CLASS_NAMES
+PLACEMENTS: .#PLACEMENTS
+PLACEMENT_STAGE: .#PLACEMENT_STAGE
+POWERED_CLASSES: .#POWERED_CLASSES
+POWER_DRAW: .#POWER_DRAW
+POWER_LIMIT: .#POWER_LIMIT
+POWER_OUTPUT: .#POWER_OUTPUT
+PRICES: .#PRICES
+PRICES_FORMAT: .#PRICES_FORMAT
+PRICE_UNIT: .#PRICE_UNIT
+PSU_LOAD: .#PSU_LOAD
+PURCHASE: .#PURCHASE
+Part: .#Part
+PartClass: .#PartClass
+PartLine: .#PartLine
+PartOf: .#PartOf
+Place: .#Place
+Placement: .#Placement
+PriceLine: .#PriceLine
+PriceList: .#PriceList
+PriceListResult: .#PriceListResult
+RESERVE_MEMORY: .#RESERVE_MEMORY
+RESERVE_THREADS: .#RESERVE_THREADS
+ROOM_HEAT: .#ROOM_HEAT
+ROOM_IDLE_HEAT: .#ROOM_IDLE_HEAT
+ROOM_MACHINES: .#ROOM_MACHINES
+ROOM_NOISE: .#ROOM_NOISE
+RUNNER_SLOTS: .#RUNNER_SLOTS
+Room: .#Room
+RuntimePoint: .#RuntimePoint
+SITE_COST: .#SITE_COST
+SITE_COST_MEASURES: .#SITE_COST_MEASURES
+SITE_FIELDS: .#SITE_FIELDS
+SITE_FORMAT: .#SITE_FORMAT
+SITE_FREE_MEMORY: .#SITE_FREE_MEMORY
+SITE_FREE_THREADS: .#SITE_FREE_THREADS
+SITE_IDLE_COST: .#SITE_IDLE_COST
+SITE_IDLE_POWER: .#SITE_IDLE_POWER
+SITE_KEY: .#SITE_KEY
+SITE_MEASURES: .#SITE_MEASURES
+SITE_POWER: .#SITE_POWER
+SITE_RULES: .#SITE_RULES
+SITE_RUNNER_SLOTS: .#SITE_RUNNER_SLOTS
+SITE_WORK_MEMORY: .#SITE_WORK_MEMORY
+SITE_WORK_THREADS: .#SITE_WORK_THREADS
+SLOT_COST: .#SLOT_COST
+SOURCE_LOAD_LOW: .#SOURCE_LOAD_LOW
+STOCK: .#STOCK
+STORAGE: .#STORAGE
+type Share: .#Share
+Site: .#Site
+SiteCheckOptions: .#SiteCheckOptions
+SiteCheckResult: .#SiteCheckResult
+SiteEvaluation: .#SiteEvaluation
+SiteEvaluationResult: .#SiteEvaluationResult
+SiteFinding: .#SiteFinding
+SiteLevel: .#SiteLevel
+SiteMeasure: .#SiteMeasure
+SiteMeasureOptions: .#SiteMeasureOptions
+SiteMeasureResult: .#SiteMeasureResult
+SiteMeasureValue: .#SiteMeasureValue
+SiteOptions: .#SiteOptions
+SiteResult: .#SiteResult
+SiteRule: .#SiteRule
+SiteTree: .#SiteTree
+SiteTreeResult: .#SiteTreeResult
+Slot: .#Slot
+SplitRange: .#SplitRange
+SplitStage: .#SplitStage
+StageSlot: .#StageSlot
+THREADS: .#THREADS
+TOTAL_COST: .#TOTAL_COST
+TYPED_PART_LENGTH: .#TYPED_PART_LENGTH
+TypedPart: .#TypedPart
+TypedPartKind: .#TypedPartKind
+TypedPartValue: .#TypedPartValue
+USABLE_FROM_POINTS: .#USABLE_FROM_POINTS
+Verdict: .#Verdict
+WALL_IDLE_POWER: .#WALL_IDLE_POWER
+WALL_POWER: .#WALL_POWER
+WORK_KIND: .#WORK_KIND
+WORK_MEMORY: .#WORK_MEMORY
+WORK_STAGE_PREFIX: .#WORK_STAGE_PREFIX
+WORK_THREADS: .#WORK_THREADS
+type WorkClass: .#WorkClass
+WorkLine: .#WorkLine
+amountOf: .#amountOf
+backupSchema: .#backupSchema
+backupSpace: .#backupSpace
+checkBackup: .#checkBackup
+checkDesign: .#checkDesign
+checkDesignConfig: .#checkDesignConfig
+checkSite: .#checkSite
+costVariables: .#costVariables
+designOf: .#designOf
+designSpace: .#designSpace
+designTree: .#designTree
+detailOf: .#detailOf
+evaluateBackup: .#evaluateBackup
+evaluateDesign: .#evaluateDesign
+evaluateSite: .#evaluateSite
+evolveDesigns: .#evolveDesigns
+fieldSchema: .#fieldSchema
+fieldValue: .#fieldValue
+freeCounts: .#freeCounts
+knownPartSchema: .#knownPartSchema
+levelOf: .#levelOf
+lineRecord: .#lineRecord
+machineSchema: .#machineSchema
+measureBackup: .#measureBackup
+measureDesign: .#measureDesign
+measureSite: .#measureSite
+overall: .#overall
+partSchema: .#partSchema
+placeMachines: .#placeMachines
+priceListSchema: .#priceListSchema
+readBackup: .#readBackup
+readCatalog: .#readCatalog
+readKnownCatalog: .#readKnownCatalog
+readPrices: .#readPrices
+readSite: .#readSite
+readTypedPart: .#readTypedPart
+siteSchema: .#siteSchema
+siteTree: .#siteTree
+siteWorkMeasures: .#siteWorkMeasures
+siteWorkRules: .#siteWorkRules
+sweepDesigns: .#sweepDesigns
+unitsInFree: .#unitsInFree
+verdictOf: .#verdictOf
+withSpaceWork: .#withSpaceWork
+workCapacity: .#workCapacity
+workMeasures: .#workMeasures
+workObjectives: .#workObjectives
+workRecord: .#workRecord
+workStage: .#workStage
+workUnits: .#workUnits
 
 ## ./sample (build/sample.d.ts): names
 
-SAMPLE_MACHINE: build/sample.d.ts#SAMPLE_MACHINE
-SAMPLE_PARTS: build/sample.d.ts#SAMPLE_PARTS
-SAMPLE_PRICES: build/sample.d.ts#SAMPLE_PRICES
-SAMPLE_SITE: build/sample.d.ts#SAMPLE_SITE
+SAMPLE_MACHINE: ./sample#SAMPLE_MACHINE
+SAMPLE_PARTS: ./sample#SAMPLE_PARTS
+SAMPLE_PRICES: ./sample#SAMPLE_PRICES
+SAMPLE_SITE: ./sample#SAMPLE_SITE
 
 ## Declarations
 
-### build/index.d.ts#BACKUP_CEILING_HIGH
+### .#BACKUP_CEILING_HIGH
 export declare const BACKUP_CEILING_HIGH: Expr;
 
-### build/index.d.ts#BACKUP_CEILING_LOW
+### .#BACKUP_CEILING_LOW
 export declare const BACKUP_CEILING_LOW: Expr;
 
-### build/index.d.ts#BACKUP_CHARGE
+### .#BACKUP_CHARGE
 export declare const BACKUP_CHARGE: Expr;
 
-### build/index.d.ts#BACKUP_CHARGES
+### .#BACKUP_CHARGES
 export declare const BACKUP_CHARGES: Expr;
 
-### build/index.d.ts#BACKUP_CHARGES_CEILING
+### .#BACKUP_CHARGES_CEILING
 export declare const BACKUP_CHARGES_CEILING: Expr;
 
-### build/index.d.ts#BACKUP_FORMAT
+### .#BACKUP_FORMAT
 export declare const BACKUP_FORMAT = "backup/1";
 
-### build/index.d.ts#BACKUP_LIMIT
+### .#BACKUP_LIMIT
 export declare const BACKUP_LIMIT: Expr;
 
-### build/index.d.ts#BACKUP_LOAD_HIGH
+### .#BACKUP_LOAD_HIGH
 export declare const BACKUP_LOAD_HIGH: Expr;
 
-### build/index.d.ts#BACKUP_LOAD_LOW
+### .#BACKUP_LOAD_LOW
 export declare const BACKUP_LOAD_LOW: Expr;
 
-### build/index.d.ts#BACKUP_MEASURES
+### .#BACKUP_MEASURES
 export declare const BACKUP_MEASURES: readonly BackupMeasure[];
 
-### build/index.d.ts#BACKUP_MINUTES_HIGH
+### .#BACKUP_MINUTES_HIGH
 export declare const BACKUP_MINUTES_HIGH: Expr;
 
-### build/index.d.ts#BACKUP_MINUTES_LOW
+### .#BACKUP_MINUTES_LOW
 export declare const BACKUP_MINUTES_LOW: Expr;
 
-### build/index.d.ts#BACKUP_PLUGS
+### .#BACKUP_PLUGS
 export declare const BACKUP_PLUGS: Expr;
 
-### build/index.d.ts#BACKUP_PRICE_PER_CHARGE
+### .#BACKUP_PRICE_PER_CHARGE
 export declare const BACKUP_PRICE_PER_CHARGE: Expr;
 
-### build/index.d.ts#BACKUP_PRICE_PER_MINUTE
+### .#BACKUP_PRICE_PER_MINUTE
 export declare const BACKUP_PRICE_PER_MINUTE: Expr;
 
-### build/index.d.ts#BACKUP_RANK_BY_CHARGES
+### .#BACKUP_RANK_BY_CHARGES
 export declare const BACKUP_RANK_BY_CHARGES: Expr;
 
-### build/index.d.ts#BACKUP_RANK_BY_MINUTES
+### .#BACKUP_RANK_BY_MINUTES
 export declare const BACKUP_RANK_BY_MINUTES: Expr;
 
-### build/index.d.ts#BACKUP_RULES
+### .#BACKUP_RULES
 export declare const BACKUP_RULES: readonly BackupRule[];
 
-### build/index.d.ts#Backup
+### .#BUSY
+export declare const BUSY = "busy";
+
+### .#Backup
 export interface Backup {
   readonly format: typeof BACKUP_FORMAT;
   readonly loads: readonly BackupLoad[];
   readonly sources: readonly BackupSource[];
 }
 
-### build/index.d.ts#BackupCheckOptions
+### .#BackupCheckOptions
 export interface BackupCheckOptions extends BackupOptions {
   readonly rules?: readonly BackupRule[];
 }
 
-### build/index.d.ts#BackupCheckResult
+### .#BackupCheckResult
 export type BackupCheckResult = {
   readonly ok: true;
   readonly findings: readonly BackupFinding[];
@@ -349,14 +352,14 @@ export type BackupCheckResult = {
   readonly problems: readonly string[];
 };
 
-### build/index.d.ts#BackupEvaluation
+### .#BackupEvaluation
 export interface BackupEvaluation<T> {
   readonly source: string;
   readonly item: T;
   readonly result: Result<unknown>;
 }
 
-### build/index.d.ts#BackupEvaluationResult
+### .#BackupEvaluationResult
 export type BackupEvaluationResult<T> = {
   readonly ok: true;
   readonly sources: readonly CalibratedSource[];
@@ -366,7 +369,7 @@ export type BackupEvaluationResult<T> = {
   readonly problems: readonly string[];
 };
 
-### build/index.d.ts#BackupFinding
+### .#BackupFinding
 export interface BackupFinding {
   readonly source: string;
   readonly rule: string;
@@ -375,7 +378,7 @@ export interface BackupFinding {
   readonly detail?: string;
 }
 
-### build/index.d.ts#BackupLoad
+### .#BackupLoad
 export interface BackupLoad {
   readonly id: string;
   readonly low: Quantity;
@@ -384,7 +387,7 @@ export interface BackupLoad {
   readonly charge?: Quantity;
 }
 
-### build/index.d.ts#BackupMeasure
+### .#BackupMeasure
 export interface BackupMeasure {
   readonly id: string;
   readonly sentence: string;
@@ -392,12 +395,12 @@ export interface BackupMeasure {
   readonly program: Expr;
 }
 
-### build/index.d.ts#BackupMeasureOptions
+### .#BackupMeasureOptions
 export interface BackupMeasureOptions extends BackupOptions {
   readonly measures?: readonly BackupMeasure[];
 }
 
-### build/index.d.ts#BackupMeasureResult
+### .#BackupMeasureResult
 export type BackupMeasureResult = {
   readonly ok: true;
   readonly sources: readonly CalibratedSource[];
@@ -407,7 +410,7 @@ export type BackupMeasureResult = {
   readonly problems: readonly string[];
 };
 
-### build/index.d.ts#BackupMeasureValue
+### .#BackupMeasureValue
 export interface BackupMeasureValue {
   readonly source: string;
   readonly measure: string;
@@ -416,12 +419,12 @@ export interface BackupMeasureValue {
   readonly detail?: string;
 }
 
-### build/index.d.ts#BackupOptions
+### .#BackupOptions
 export interface BackupOptions {
   readonly continuousShare?: number;
 }
 
-### build/index.d.ts#BackupResult
+### .#BackupResult
 export type BackupResult = {
   readonly ok: true;
   readonly value: Backup;
@@ -430,14 +433,14 @@ export type BackupResult = {
   readonly problems: readonly string[];
 };
 
-### build/index.d.ts#BackupRule
+### .#BackupRule
 export interface BackupRule {
   readonly id: string;
   readonly sentence: string;
   readonly program: Expr;
 }
 
-### build/index.d.ts#BackupSource
+### .#BackupSource
 export interface BackupSource {
   readonly id: string;
   readonly need: string;
@@ -453,7 +456,7 @@ export interface BackupSource {
   readonly price?: Quantity;
 }
 
-### build/index.d.ts#BackupSpaceResult
+### .#BackupSpaceResult
 export type BackupSpaceResult = {
   readonly ok: true;
   readonly sources: readonly CalibratedSource[];
@@ -463,25 +466,43 @@ export type BackupSpaceResult = {
   readonly problems: readonly string[];
 };
 
-### build/index.d.ts#Basis
+### .#Basis
 export type Basis = "input" | "capacity" | "points";
 
-### build/index.d.ts#BatteryCapacity
+### .#BatteryCapacity
 export interface BatteryCapacity {
   readonly charge: Quantity;
   readonly voltage: Quantity;
 }
 
-### build/index.d.ts#COPIES_STAGE
+### .#CIRCUIT_CURRENT
+export declare const CIRCUIT_CURRENT: Expr;
+
+### .#CIRCUIT_IDLE_LOAD
+export declare const CIRCUIT_IDLE_LOAD: Expr;
+
+### .#CIRCUIT_LIMIT
+export declare const CIRCUIT_LIMIT: Expr;
+
+### .#CIRCUIT_LOAD
+export declare const CIRCUIT_LOAD: Expr;
+
+### .#CIRCUIT_PLUGS
+export declare const CIRCUIT_PLUGS: Expr;
+
+### .#CLUSTER_KEY
+export declare const CLUSTER_KEY = "cluster";
+
+### .#COPIES_STAGE
 export declare const COPIES_STAGE = "copies";
 
-### build/index.d.ts#CORES
+### .#CORES
 export declare const CORES: Expr;
 
-### build/index.d.ts#COUNT_PARAM
+### .#COUNT_PARAM
 export declare const COUNT_PARAM = "count";
 
-### build/index.d.ts#CalibratedSource
+### .#CalibratedSource
 export interface CalibratedSource extends BackupSource {
   readonly continuousShare: number;
   readonly basis: {
@@ -491,12 +512,21 @@ export interface CalibratedSource extends BackupSource {
   };
 }
 
-### build/index.d.ts#CheckOptions
+### .#CatalogResult
+export type CatalogResult<P extends KnownPart = Part> = {
+  readonly ok: true;
+  readonly value: ReadonlyMap<string, P>;
+} | {
+  readonly ok: false;
+  readonly problems: readonly string[];
+};
+
+### .#CheckOptions
 export interface CheckOptions extends DesignOptions {
   readonly rules?: readonly FitRule[];
 }
 
-### build/index.d.ts#CheckResult
+### .#CheckResult
 export type CheckResult = {
   readonly ok: true;
   readonly findings: readonly Finding[];
@@ -505,7 +535,16 @@ export type CheckResult = {
   readonly problems: readonly string[];
 };
 
-### build/index.d.ts#CopiesLimit
+### .#Circuit
+export interface Circuit {
+  readonly id: string;
+  readonly voltage: Quantity;
+  readonly breaker: Quantity;
+  readonly sockets: number;
+  readonly otherLoad: Quantity;
+}
+
+### .#CopiesLimit
 export interface CopiesLimit {
   readonly rule: string;
   readonly free: number;
@@ -513,59 +552,92 @@ export interface CopiesLimit {
   readonly max: number;
 }
 
-### build/index.d.ts#CountRange
+### .#CostOptions
+export interface CostOptions {
+  readonly prices?: PriceList;
+  readonly stock?: readonly PartLine[];
+  readonly owned?: readonly string[];
+  readonly horizon?: Quantity;
+  readonly busy?: number;
+}
+
+### .#CountRange
 export interface CountRange {
   readonly min: number;
   readonly max: number;
 }
 
-### build/index.d.ts#DEFAULT_CONTINUOUS_SHARE
+### .#DEFAULT_BUSY
+export declare const DEFAULT_BUSY = 1;
+
+### .#DEFAULT_CONTINUOUS_SHARE
 export declare const DEFAULT_CONTINUOUS_SHARE = .8;
 
-### build/index.d.ts#DEFAULT_COPIES
+### .#DEFAULT_COPIES
 export declare const DEFAULT_COPIES: CountRange;
 
-### build/index.d.ts#DEFAULT_SLOTS
+### .#DEFAULT_HORIZON
+export declare const DEFAULT_HORIZON: Quantity;
+
+### .#DEFAULT_JOB
+export declare const DEFAULT_JOB: Share;
+
+### .#DEFAULT_PSU_LOAD
+export declare const DEFAULT_PSU_LOAD = .8;
+
+### .#DEFAULT_RESERVE
+export declare const DEFAULT_RESERVE: Share;
+
+### .#DEFAULT_SLOTS
 export declare const DEFAULT_SLOTS: readonly Slot[];
 
-### build/index.d.ts#DESIGN_ENGINE
+### .#DESIGN_ENGINE
 export declare const DESIGN_ENGINE = "cluster-design";
 
-### build/index.d.ts#DESIGN_OBJECTIVES
+### .#DESIGN_OBJECTIVES
 export declare const DESIGN_OBJECTIVES: readonly DesignObjective[];
 
-### build/index.d.ts#DESIGN_SPACE_VERSION
+### .#DESIGN_SPACE_VERSION
 export declare const DESIGN_SPACE_VERSION = "1";
 
-### build/index.d.ts#DESIGN_SWEEP_EVALUATOR
+### .#DESIGN_SWEEP_EVALUATOR
 export declare const DESIGN_SWEEP_EVALUATOR = "cluster-design-sweep/1";
 
-### build/index.d.ts#DerivedConstraint
+### .#DerivedConstraint
 export interface DerivedConstraint {
   readonly constraint: SpaceConstraint;
   readonly reason: string;
 }
 
-### build/index.d.ts#Design
+### .#Design
 export interface Design {
   readonly machines: readonly Machine[];
   readonly site: Site;
   readonly added: readonly Machine[];
 }
 
-### build/index.d.ts#DesignCheckOptions
+### .#DesignCheckOptions
 export interface DesignCheckOptions extends DesignOptions, SiteOptions {
   readonly fitRules?: readonly FitRule[];
   readonly siteRules?: readonly SiteRule[];
 }
 
-### build/index.d.ts#DesignEvolution
+### .#DesignEvaluation
+export type DesignEvaluation<T> = {
+  readonly ok: true;
+  readonly evaluations: readonly Evaluation<T>[];
+} | {
+  readonly ok: false;
+  readonly problems: readonly string[];
+};
+
+### .#DesignEvolution
 export interface DesignEvolution {
   readonly run: EvolveRun;
   readonly unread: Readonly<Record<string, readonly string[]>>;
 }
 
-### build/index.d.ts#DesignEvolveOptions
+### .#DesignEvolveOptions
 export interface DesignEvolveOptions extends DesignSearchOptions {
   readonly seed: number | string;
   readonly evaluations: number;
@@ -575,7 +647,7 @@ export interface DesignEvolveOptions extends DesignSearchOptions {
   readonly sample?: EvolveSample;
 }
 
-### build/index.d.ts#DesignInput
+### .#DesignInput
 export interface DesignInput {
   readonly catalog: ReadonlyMap<string, KnownPart>;
   readonly site: Site;
@@ -583,20 +655,29 @@ export interface DesignInput {
   readonly prefix?: string;
 }
 
-### build/index.d.ts#DesignObjective
+### .#DesignObjective
 export interface DesignObjective {
   readonly name: string;
   readonly goal: Goal;
   readonly measure: string;
 }
 
-### build/index.d.ts#DesignSearchOptions
+### .#DesignOptions
+export interface DesignOptions {
+  readonly psuLoad?: number;
+  readonly job?: Share;
+  readonly reserve?: Share;
+  readonly cost?: CostOptions;
+  readonly work?: readonly WorkClass[];
+}
+
+### .#DesignSearchOptions
 export interface DesignSearchOptions extends DesignCheckOptions {
   readonly objectives?: readonly DesignObjective[];
   readonly measures?: readonly SiteMeasure[];
 }
 
-### build/index.d.ts#DesignSpace
+### .#DesignSpace
 export interface DesignSpace {
   readonly space: StrategySpace;
   readonly slots: readonly StageSlot[];
@@ -608,7 +689,7 @@ export interface DesignSpace {
   readonly limits: readonly CopiesLimit[];
 }
 
-### build/index.d.ts#DesignSpaceOptions
+### .#DesignSpaceOptions
 export interface DesignSpaceOptions extends DesignOptions {
   readonly slots?: readonly Slot[];
   readonly copies?: CountRange;
@@ -619,477 +700,24 @@ export interface DesignSpaceOptions extends DesignOptions {
   readonly split?: readonly SplitRange[];
 }
 
-### build/index.d.ts#DesignSweep
+### .#DesignSweep
 export interface DesignSweep {
   readonly run: SweepRun;
   readonly unread: Readonly<Record<string, readonly string[]>>;
 }
 
-### build/index.d.ts#DesignSweepOptions
+### .#DesignSweepOptions
 export interface DesignSweepOptions extends DesignSearchOptions {
   readonly enumerate: GridOptions | SweepSample;
 }
 
-### build/index.d.ts#DesignVerdict
-export interface DesignVerdict {
-  readonly id: string;
-  readonly verdict: Verdict;
-  readonly machine: readonly Finding[];
-  readonly site: readonly SiteFinding[];
-  readonly design: Design;
-}
-
-### build/index.d.ts#ENERGY_FROM_CAPACITY
-export declare const ENERGY_FROM_CAPACITY: Expr;
-
-### build/index.d.ts#Exclusion
-export interface Exclusion {
-  readonly stage: string;
-  readonly part: string;
-  readonly rule: string;
-}
-
-### build/index.d.ts#FIT_RULES
-export declare const FIT_RULES: readonly FitRule[];
-
-### build/index.d.ts#FREE_MEMORY
-export declare const FREE_MEMORY: Expr;
-
-### build/index.d.ts#FREE_THREADS
-export declare const FREE_THREADS: Expr;
-
-### build/index.d.ts#Finding
-export interface Finding {
-  readonly machine: string;
-  readonly rule: string;
-  readonly sentence: string;
-  readonly verdict: Verdict;
-  readonly detail?: string;
-}
-
-### build/index.d.ts#FitRule
-export interface FitRule {
-  readonly id: string;
-  readonly sentence: string;
-  readonly classes: readonly PartClass[];
-  readonly program: Expr;
-}
-
-### build/index.d.ts#FreeCounts
-export interface FreeCounts {
-  readonly rooms: Map<string, number>;
-  readonly circuits: Map<string, number>;
-}
-
-### build/index.d.ts#IDLE_DRAW
-export declare const IDLE_DRAW: Expr;
-
-### build/index.d.ts#JOB_MEMORY
-export declare const JOB_MEMORY = "jobMemory";
-
-### build/index.d.ts#JOB_THREADS
-export declare const JOB_THREADS = "jobThreads";
-
-### build/index.d.ts#MEMORY
-export declare const MEMORY: Expr;
-
-### build/index.d.ts#MINUTES_PER_HOUR
-export declare const MINUTES_PER_HOUR: number;
-
-### build/index.d.ts#NOISE
-export declare const NOISE: Expr;
-
-### build/index.d.ts#NOISE_ENERGY
-export declare const NOISE_ENERGY: Expr;
-
-### build/index.d.ts#NOISY_CLASSES
-export declare const NOISY_CLASSES: readonly PartClass[];
-
-### build/index.d.ts#OTHER_PART_KINDS
-export declare const OTHER_PART_KINDS: readonly ["sbc", "ups", "router", "switch", "nic", "cable", "other"];
-
-### build/index.d.ts#OWN_USE_FROM_POINTS
-export declare const OWN_USE_FROM_POINTS: Expr;
-
-### build/index.d.ts#Outcome
-export type Outcome<T> = {
-  readonly ok: true;
-  readonly value: T;
-} | {
-  readonly ok: false;
-  readonly problems: readonly string[];
-};
-
-### build/index.d.ts#PLACEMENTS
-export declare const PLACEMENTS: readonly ["fill", "spread"];
-
-### build/index.d.ts#PLACEMENT_STAGE
-export declare const PLACEMENT_STAGE = "placement";
-
-### build/index.d.ts#POWERED_CLASSES
-export declare const POWERED_CLASSES: readonly PartClass[];
-
-### build/index.d.ts#POWER_DRAW
-export declare const POWER_DRAW: Expr;
-
-### build/index.d.ts#POWER_LIMIT
-export declare const POWER_LIMIT: Expr;
-
-### build/index.d.ts#POWER_OUTPUT
-export declare const POWER_OUTPUT: Expr;
-
-### build/index.d.ts#PSU_LOAD
-export declare const PSU_LOAD = "psuLoad";
-
-### build/index.d.ts#Placement
-export type Placement = (typeof PLACEMENTS)[number];
-
-### build/index.d.ts#RESERVE_MEMORY
-export declare const RESERVE_MEMORY = "reserveMemory";
-
-### build/index.d.ts#RESERVE_THREADS
-export declare const RESERVE_THREADS = "reserveThreads";
-
-### build/index.d.ts#RUNNER_SLOTS
-export declare const RUNNER_SLOTS: Expr;
-
-### build/index.d.ts#RuntimePoint
-export interface RuntimePoint {
-  readonly load: Quantity;
-  readonly time: Quantity;
-}
-
-### build/index.d.ts#SOURCE_LOAD_LOW
-export declare const SOURCE_LOAD_LOW: BackupRule;
-
-### build/index.d.ts#STORAGE
-export declare const STORAGE: Expr;
-
-### build/index.d.ts#SiteCheckOptions
-export interface SiteCheckOptions extends SiteOptions {
-  readonly rules?: readonly SiteRule[];
-}
-
-### build/index.d.ts#SiteCheckResult
-export type SiteCheckResult = {
-  readonly ok: true;
-  readonly findings: readonly SiteFinding[];
-} | {
-  readonly ok: false;
-  readonly problems: readonly string[];
-};
-
-### build/index.d.ts#SiteEvaluation
-export interface SiteEvaluation<T> {
-  readonly level: SiteLevel;
-  readonly id: string;
-  readonly item: T;
-  readonly result: Result<unknown>;
-}
-
-### build/index.d.ts#SiteEvaluationResult
-export type SiteEvaluationResult<T> = {
-  readonly ok: true;
-  readonly evaluations: readonly SiteEvaluation<T>[];
-} | {
-  readonly ok: false;
-  readonly problems: readonly string[];
-};
-
-### build/index.d.ts#SiteFinding
-export interface SiteFinding {
-  readonly level: SiteLevel;
-  readonly id: string;
-  readonly rule: string;
-  readonly sentence: string;
-  readonly verdict: Verdict;
-  readonly detail?: string;
-}
-
-### build/index.d.ts#SiteMeasureOptions
-export interface SiteMeasureOptions extends SiteOptions {
-  readonly measures?: readonly SiteMeasure[];
-}
-
-### build/index.d.ts#SiteMeasureResult
-export type SiteMeasureResult = {
-  readonly ok: true;
-  readonly values: readonly SiteMeasureValue[];
-} | {
-  readonly ok: false;
-  readonly problems: readonly string[];
-};
-
-### build/index.d.ts#SiteMeasureValue
-export interface SiteMeasureValue {
-  readonly level: SiteLevel;
-  readonly id: string;
-  readonly measure: string;
-  readonly unit: string;
-  readonly value?: number;
-  readonly detail?: string;
-}
-
-### build/index.d.ts#SiteOptions
-export interface SiteOptions extends DesignOptions {
-  readonly continuousLoad?: number;
-}
-
-### build/index.d.ts#Slot
-export interface Slot extends CountRange {
-  readonly class: PartClass;
-  readonly optional?: boolean;
-}
-
-### build/index.d.ts#SplitRange
-export interface SplitRange extends CountRange {
-  readonly class: string;
-}
-
-### build/index.d.ts#SplitStage
-export interface SplitStage extends SplitRange {
-  readonly stage: string;
-}
-
-### build/index.d.ts#StageSlot
-export interface StageSlot extends Slot {
-  readonly stage: string;
-}
-
-### build/index.d.ts#THREADS
-export declare const THREADS: Expr;
-
-### build/index.d.ts#TYPED_PART_LENGTH
-export declare const TYPED_PART_LENGTH = 300;
-
-### build/index.d.ts#TypedPart
-export interface TypedPart {
-  readonly kind: TypedPartKind;
-  readonly count: number;
-  readonly name: string;
-  readonly fields: Readonly<Record<string, TypedPartValue>>;
-  readonly facts: Readonly<Record<string, TypedPartValue>>;
-}
-
-### build/index.d.ts#TypedPartKind
-export type TypedPartKind = PartClass | (typeof OTHER_PART_KINDS)[number];
-
-### build/index.d.ts#TypedPartValue
-export type TypedPartValue = string | number | Quantity;
-
-### build/index.d.ts#USABLE_FROM_POINTS
-export declare const USABLE_FROM_POINTS: Expr;
-
-### build/index.d.ts#Verdict
-export type Verdict = "fits" | "breaks" | "unread";
-
-### build/index.d.ts#WALL_IDLE_POWER
-export declare const WALL_IDLE_POWER: Expr;
-
-### build/index.d.ts#WALL_POWER
-export declare const WALL_POWER: Expr;
-
-### build/index.d.ts#WORK_MEMORY
-export declare const WORK_MEMORY: Expr;
-
-### build/index.d.ts#WORK_STAGE_PREFIX
-export declare const WORK_STAGE_PREFIX = "work-";
-
-### build/index.d.ts#WORK_THREADS
-export declare const WORK_THREADS: Expr;
-
-### build/index.d.ts#backupSchema
-export declare const backupSchema: z.ZodType<Backup>;
-
-### build/index.d.ts#backupSpace
-export declare function backupSpace(backup: Backup, options?: BackupOptions): BackupSpaceResult;
-
-### build/index.d.ts#checkBackup
-export declare function checkBackup(backup: Backup, options?: BackupCheckOptions): BackupCheckResult;
-
-### build/index.d.ts#checkDesign
-export declare function checkDesign(machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, options?: CheckOptions): CheckResult;
-
-### build/index.d.ts#checkDesignConfig
-export declare function checkDesignConfig(design: DesignSpace, config: StrategyConfig, input: DesignInput, options?: DesignCheckOptions): Outcome<DesignVerdict>;
-
-### build/index.d.ts#checkSite
-export declare function checkSite(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, options?: SiteCheckOptions): SiteCheckResult;
-
-### build/index.d.ts#designOf
-export declare function designOf(design: DesignSpace, config: StrategyConfig, input: DesignInput): Outcome<Design>;
-
-### build/index.d.ts#designSpace
-export declare function designSpace(catalog: ReadonlyMap<string, KnownPart>, options?: DesignSpaceOptions): Outcome<DesignSpace>;
-
-### build/index.d.ts#detailOf
-export declare function detailOf(error: VexError): string;
-
-### build/index.d.ts#evaluateBackup
-export declare function evaluateBackup<T extends {
-  readonly program: Expr;
-}>(backup: Backup, items: readonly T[], options?: BackupOptions): BackupEvaluationResult<T>;
-
-### build/index.d.ts#evaluateSite
-export declare function evaluateSite<T extends {
-  readonly level: SiteLevel;
-  readonly program: Expr;
-}>(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, items: readonly T[], options?: SiteOptions): SiteEvaluationResult<T>;
-
-### build/index.d.ts#evolveDesigns
-export declare function evolveDesigns(design: DesignSpace, input: DesignInput, options: DesignEvolveOptions): Outcome<DesignEvolution>;
-
-### build/index.d.ts#freeCounts
-export declare function freeCounts(site: Site, fixed: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>): FreeCounts;
-
-### build/index.d.ts#levelOf
-export declare const levelOf: (energy: Expr) => Expr;
-
-### build/index.d.ts#measureBackup
-export declare function measureBackup(backup: Backup, options?: BackupMeasureOptions): BackupMeasureResult;
-
-### build/index.d.ts#measureSite
-export declare function measureSite(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, options?: SiteMeasureOptions): SiteMeasureResult;
-
-### build/index.d.ts#overall
-export declare function overall(findings: readonly Pick<Finding, "verdict">[]): Verdict;
-
-### build/index.d.ts#placeMachines
-export declare function placeMachines(site: Site, fixed: readonly Machine[], added: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, placement: Placement): Outcome<readonly Place[]>;
-
-### build/index.d.ts#readBackup
-export declare function readBackup(value: unknown): BackupResult;
-
-### build/index.d.ts#readTypedPart
-export declare function readTypedPart(text: string): TypedPart;
-
-### build/index.d.ts#sweepDesigns
-export declare function sweepDesigns(design: DesignSpace, input: DesignInput, options: DesignSweepOptions): Outcome<DesignSweep>;
-
-### build/index.d.ts#unitsInFree
-export declare function unitsInFree(threads: Expr, memory: Expr): Expr;
-
-### build/index.d.ts#verdictOf
-export declare function verdictOf(result: Result<unknown>): {
-  readonly verdict: Verdict;
-  readonly detail?: string;
-};
-
-### build/index.d.ts#withSpaceWork
-export declare function withSpaceWork<T extends DesignOptions>(design: DesignSpace, options: T): T;
-
-### build/index.d.ts#workCapacity
-export declare function workCapacity(work: WorkClass): Expr;
-
-### build/index.d.ts#workObjectives
-export declare function workObjectives(classes: readonly WorkClass[]): readonly DesignObjective[];
-
-### build/index.d.ts#workStage
-export declare const workStage: (id: string) => string;
-
-### build/index.d.ts#workUnits
-export declare const workUnits: (id: string) => Expr;
-
-### build/sample.d.ts#SAMPLE_MACHINE
-export declare const SAMPLE_MACHINE: Machine;
-
-### build/sample.d.ts#SAMPLE_PARTS
-export declare const SAMPLE_PARTS: readonly Part[];
-
-### build/sample.d.ts#SAMPLE_PRICES
-export declare const SAMPLE_PRICES: PriceList;
-
-### build/sample.d.ts#SAMPLE_SITE
-export declare const SAMPLE_SITE: Site;
-
-### build/site.chunk.d.ts#BUSY
-export declare const BUSY = "busy";
-
-### build/site.chunk.d.ts#CIRCUIT_CURRENT
-export declare const CIRCUIT_CURRENT: Expr;
-
-### build/site.chunk.d.ts#CIRCUIT_IDLE_LOAD
-export declare const CIRCUIT_IDLE_LOAD: Expr;
-
-### build/site.chunk.d.ts#CIRCUIT_LIMIT
-export declare const CIRCUIT_LIMIT: Expr;
-
-### build/site.chunk.d.ts#CIRCUIT_LOAD
-export declare const CIRCUIT_LOAD: Expr;
-
-### build/site.chunk.d.ts#CIRCUIT_PLUGS
-export declare const CIRCUIT_PLUGS: Expr;
-
-### build/site.chunk.d.ts#CLUSTER_KEY
-export declare const CLUSTER_KEY = "cluster";
-
-### build/site.chunk.d.ts#CatalogResult
-export type CatalogResult<P extends KnownPart = Part> = {
-  readonly ok: true;
-  readonly value: ReadonlyMap<string, P>;
-} | {
-  readonly ok: false;
-  readonly problems: readonly string[];
-};
-
-### build/site.chunk.d.ts#Circuit
-export interface Circuit {
-  readonly id: string;
-  readonly voltage: Quantity;
-  readonly breaker: Quantity;
-  readonly sockets: number;
-  readonly otherLoad: Quantity;
-}
-
-### build/site.chunk.d.ts#CostOptions
-export interface CostOptions {
-  readonly prices?: PriceList;
-  readonly stock?: readonly PartLine[];
-  readonly owned?: readonly string[];
-  readonly horizon?: Quantity;
-  readonly busy?: number;
-}
-
-### build/site.chunk.d.ts#DEFAULT_BUSY
-export declare const DEFAULT_BUSY = 1;
-
-### build/site.chunk.d.ts#DEFAULT_HORIZON
-export declare const DEFAULT_HORIZON: Quantity;
-
-### build/site.chunk.d.ts#DEFAULT_JOB
-export declare const DEFAULT_JOB: Share;
-
-### build/site.chunk.d.ts#DEFAULT_PSU_LOAD
-export declare const DEFAULT_PSU_LOAD = .8;
-
-### build/site.chunk.d.ts#DEFAULT_RESERVE
-export declare const DEFAULT_RESERVE: Share;
-
-### build/site.chunk.d.ts#DesignEvaluation
-export type DesignEvaluation<T> = {
-  readonly ok: true;
-  readonly evaluations: readonly Evaluation<T>[];
-} | {
-  readonly ok: false;
-  readonly problems: readonly string[];
-};
-
-### build/site.chunk.d.ts#DesignOptions
-export interface DesignOptions {
-  readonly psuLoad?: number;
-  readonly job?: Share;
-  readonly reserve?: Share;
-  readonly cost?: CostOptions;
-  readonly work?: readonly WorkClass[];
-}
-
-### build/site.chunk.d.ts#DesignTree
+### .#DesignTree
 export interface DesignTree {
   readonly space: Space<string, unknown>;
   readonly keys: ReadonlyMap<string, string>;
 }
 
-### build/site.chunk.d.ts#DesignTreeResult
+### .#DesignTreeResult
 export type DesignTreeResult = {
   readonly ok: true;
   readonly value: DesignTree;
@@ -1098,17 +726,45 @@ export type DesignTreeResult = {
   readonly problems: readonly string[];
 };
 
-### build/site.chunk.d.ts#ENERGY_COST
+### .#DesignVerdict
+export interface DesignVerdict {
+  readonly id: string;
+  readonly verdict: Verdict;
+  readonly machine: readonly Finding[];
+  readonly site: readonly SiteFinding[];
+  readonly design: Design;
+}
+
+### .#ENERGY_COST
 export declare const ENERGY_COST: Expr;
 
-### build/site.chunk.d.ts#Evaluation
+### .#ENERGY_FROM_CAPACITY
+export declare const ENERGY_FROM_CAPACITY: Expr;
+
+### .#Evaluation
 export interface Evaluation<T> {
   readonly machine: string;
   readonly item: T;
   readonly result: Result<unknown>;
 }
 
-### build/site.chunk.d.ts#FieldSpec
+### .#Exclusion
+export interface Exclusion {
+  readonly stage: string;
+  readonly part: string;
+  readonly rule: string;
+}
+
+### .#FIT_RULES
+export declare const FIT_RULES: readonly FitRule[];
+
+### .#FREE_MEMORY
+export declare const FREE_MEMORY: Expr;
+
+### .#FREE_THREADS
+export declare const FREE_THREADS: Expr;
+
+### .#FieldSpec
 export type FieldSpec = {
   readonly kind: "text";
 } | {
@@ -1124,7 +780,7 @@ export type FieldSpec = {
   readonly unit: string;
 };
 
-### build/site.chunk.d.ts#FieldValue
+### .#FieldValue
 export type FieldValue<F> = F extends {
   readonly kind: "text";
 } ? string : F extends {
@@ -1136,32 +792,70 @@ export type FieldValue<F> = F extends {
   readonly options: readonly (infer O)[];
 } ? O : Quantity;
 
-### build/site.chunk.d.ts#HORIZON
+### .#Finding
+export interface Finding {
+  readonly machine: string;
+  readonly rule: string;
+  readonly sentence: string;
+  readonly verdict: Verdict;
+  readonly detail?: string;
+}
+
+### .#FitRule
+export interface FitRule {
+  readonly id: string;
+  readonly sentence: string;
+  readonly classes: readonly PartClass[];
+  readonly program: Expr;
+}
+
+### .#FreeCounts
+export interface FreeCounts {
+  readonly rooms: Map<string, number>;
+  readonly circuits: Map<string, number>;
+}
+
+### .#HORIZON
 export declare const HORIZON = "horizon";
 
-### build/site.chunk.d.ts#HOURS_PER_MONTH
+### .#HOURS_PER_MONTH
 export declare const HOURS_PER_MONTH: number;
 
-### build/site.chunk.d.ts#KnownPart
+### .#IDLE_DRAW
+export declare const IDLE_DRAW: Expr;
+
+### .#JOB_MEMORY
+export declare const JOB_MEMORY = "jobMemory";
+
+### .#JOB_THREADS
+export declare const JOB_THREADS = "jobThreads";
+
+### .#KnownPart
 export type KnownPart = { [C in PartClass]: KnownPartOf<C>; }[PartClass];
 
-### build/site.chunk.d.ts#KnownPartOf
+### .#KnownPartOf
 export type KnownPartOf<C extends PartClass> = Pick<PartOf<C>, "id" | "class" | "name"> & { readonly [K in keyof (typeof PART_CLASSES)[C]]?: FieldValue<(typeof PART_CLASSES)[C][K]> | undefined; };
 
-### build/site.chunk.d.ts#MACHINE_COST_MEASURES
+### .#MACHINE_COST_MEASURES
 export declare const MACHINE_COST_MEASURES: readonly Measure[];
 
-### build/site.chunk.d.ts#MACHINE_MEASURES
+### .#MACHINE_MEASURES
 export declare const MACHINE_MEASURES: readonly Measure[];
 
-### build/site.chunk.d.ts#Machine
+### .#MEMORY
+export declare const MEMORY: Expr;
+
+### .#MINUTES_PER_HOUR
+export declare const MINUTES_PER_HOUR: number;
+
+### .#Machine
 export interface Machine {
   readonly id: string;
   readonly lines: readonly PartLine[];
   readonly work?: readonly WorkLine[] | undefined;
 }
 
-### build/site.chunk.d.ts#Measure
+### .#Measure
 export interface Measure {
   readonly id: string;
   readonly sentence: string;
@@ -1169,12 +863,12 @@ export interface Measure {
   readonly program: Expr;
 }
 
-### build/site.chunk.d.ts#MeasureOptions
+### .#MeasureOptions
 export interface MeasureOptions extends DesignOptions {
   readonly measures?: readonly Measure[];
 }
 
-### build/site.chunk.d.ts#MeasureResult
+### .#MeasureResult
 export type MeasureResult = {
   readonly ok: true;
   readonly values: readonly MeasureValue[];
@@ -1183,7 +877,7 @@ export type MeasureResult = {
   readonly problems: readonly string[];
 };
 
-### build/site.chunk.d.ts#MeasureValue
+### .#MeasureValue
 export interface MeasureValue {
   readonly machine: string;
   readonly measure: string;
@@ -1192,13 +886,37 @@ export interface MeasureValue {
   readonly detail?: string;
 }
 
-### build/site.chunk.d.ts#OWNED
+### .#NOISE
+export declare const NOISE: Expr;
+
+### .#NOISE_ENERGY
+export declare const NOISE_ENERGY: Expr;
+
+### .#NOISY_CLASSES
+export declare const NOISY_CLASSES: readonly PartClass[];
+
+### .#OTHER_PART_KINDS
+export declare const OTHER_PART_KINDS: readonly ["sbc", "ups", "router", "switch", "nic", "cable", "other"];
+
+### .#OWNED
 export declare const OWNED = "owned";
 
-### build/site.chunk.d.ts#PARTS_PRICE
+### .#OWN_USE_FROM_POINTS
+export declare const OWN_USE_FROM_POINTS: Expr;
+
+### .#Outcome
+export type Outcome<T> = {
+  readonly ok: true;
+  readonly value: T;
+} | {
+  readonly ok: false;
+  readonly problems: readonly string[];
+};
+
+### .#PARTS_PRICE
 export declare const PARTS_PRICE: Expr;
 
-### build/site.chunk.d.ts#PART_CLASSES
+### .#PART_CLASSES
 export declare const PART_CLASSES: {
   readonly cpu: {
     readonly socket: {
@@ -1438,61 +1156,85 @@ export declare const PART_CLASSES: {
   };
 };
 
-### build/site.chunk.d.ts#PART_CLASS_NAMES
+### .#PART_CLASS_NAMES
 export declare const PART_CLASS_NAMES: readonly PartClass[];
 
-### build/site.chunk.d.ts#PRICES
+### .#PLACEMENTS
+export declare const PLACEMENTS: readonly ["fill", "spread"];
+
+### .#PLACEMENT_STAGE
+export declare const PLACEMENT_STAGE = "placement";
+
+### .#POWERED_CLASSES
+export declare const POWERED_CLASSES: readonly PartClass[];
+
+### .#POWER_DRAW
+export declare const POWER_DRAW: Expr;
+
+### .#POWER_LIMIT
+export declare const POWER_LIMIT: Expr;
+
+### .#POWER_OUTPUT
+export declare const POWER_OUTPUT: Expr;
+
+### .#PRICES
 export declare const PRICES = "prices";
 
-### build/site.chunk.d.ts#PRICES_FORMAT
+### .#PRICES_FORMAT
 export declare const PRICES_FORMAT = "prices/1";
 
-### build/site.chunk.d.ts#PRICE_UNIT
+### .#PRICE_UNIT
 export declare const PRICE_UNIT = "USD";
 
-### build/site.chunk.d.ts#PURCHASE
+### .#PSU_LOAD
+export declare const PSU_LOAD = "psuLoad";
+
+### .#PURCHASE
 export declare const PURCHASE: Expr;
 
-### build/site.chunk.d.ts#Part
+### .#Part
 export type Part = { [C in PartClass]: PartOf<C>; }[PartClass];
 
-### build/site.chunk.d.ts#PartClass
+### .#PartClass
 export type PartClass = keyof typeof PART_CLASSES;
 
-### build/site.chunk.d.ts#PartLine
+### .#PartLine
 export interface PartLine {
   readonly part: string;
   readonly count: number;
 }
 
-### build/site.chunk.d.ts#PartOf
+### .#PartOf
 export type PartOf<C extends PartClass> = {
   readonly id: string;
   readonly class: C;
   readonly name: string;
 } & { readonly [K in keyof (typeof PART_CLASSES)[C]]: FieldValue<(typeof PART_CLASSES)[C][K]>; };
 
-### build/site.chunk.d.ts#Place
+### .#Place
 export interface Place {
   readonly machine: string;
   readonly circuit: string;
   readonly room: string;
 }
 
-### build/site.chunk.d.ts#PriceLine
+### .#Placement
+export type Placement = (typeof PLACEMENTS)[number];
+
+### .#PriceLine
 export interface PriceLine {
   readonly part: string;
   readonly price: Quantity;
   readonly source?: string;
 }
 
-### build/site.chunk.d.ts#PriceList
+### .#PriceList
 export interface PriceList {
   readonly format: typeof PRICES_FORMAT;
   readonly prices: readonly PriceLine[];
 }
 
-### build/site.chunk.d.ts#PriceListResult
+### .#PriceListResult
 export type PriceListResult = {
   readonly ok: true;
   readonly value: PriceList;
@@ -1501,19 +1243,28 @@ export type PriceListResult = {
   readonly problems: readonly string[];
 };
 
-### build/site.chunk.d.ts#ROOM_HEAT
+### .#RESERVE_MEMORY
+export declare const RESERVE_MEMORY = "reserveMemory";
+
+### .#RESERVE_THREADS
+export declare const RESERVE_THREADS = "reserveThreads";
+
+### .#ROOM_HEAT
 export declare const ROOM_HEAT: Expr;
 
-### build/site.chunk.d.ts#ROOM_IDLE_HEAT
+### .#ROOM_IDLE_HEAT
 export declare const ROOM_IDLE_HEAT: Expr;
 
-### build/site.chunk.d.ts#ROOM_MACHINES
+### .#ROOM_MACHINES
 export declare const ROOM_MACHINES: Expr;
 
-### build/site.chunk.d.ts#ROOM_NOISE
+### .#ROOM_NOISE
 export declare const ROOM_NOISE: Expr;
 
-### build/site.chunk.d.ts#Room
+### .#RUNNER_SLOTS
+export declare const RUNNER_SLOTS: Expr;
+
+### .#Room
 export interface Room {
   readonly id: string;
   readonly places: number;
@@ -1521,13 +1272,19 @@ export interface Room {
   readonly noiseLimit: Quantity;
 }
 
-### build/site.chunk.d.ts#SITE_COST
+### .#RuntimePoint
+export interface RuntimePoint {
+  readonly load: Quantity;
+  readonly time: Quantity;
+}
+
+### .#SITE_COST
 export declare const SITE_COST: Expr;
 
-### build/site.chunk.d.ts#SITE_COST_MEASURES
+### .#SITE_COST_MEASURES
 export declare const SITE_COST_MEASURES: readonly SiteMeasure[];
 
-### build/site.chunk.d.ts#SITE_FIELDS
+### .#SITE_FIELDS
 export declare const SITE_FIELDS: {
   readonly site: {
     readonly price: {
@@ -1573,55 +1330,61 @@ export declare const SITE_FIELDS: {
   };
 };
 
-### build/site.chunk.d.ts#SITE_FORMAT
+### .#SITE_FORMAT
 export declare const SITE_FORMAT = "site/1";
 
-### build/site.chunk.d.ts#SITE_FREE_MEMORY
+### .#SITE_FREE_MEMORY
 export declare const SITE_FREE_MEMORY: Expr;
 
-### build/site.chunk.d.ts#SITE_FREE_THREADS
+### .#SITE_FREE_THREADS
 export declare const SITE_FREE_THREADS: Expr;
 
-### build/site.chunk.d.ts#SITE_IDLE_COST
+### .#SITE_IDLE_COST
 export declare const SITE_IDLE_COST: Expr;
 
-### build/site.chunk.d.ts#SITE_IDLE_POWER
+### .#SITE_IDLE_POWER
 export declare const SITE_IDLE_POWER: Expr;
 
-### build/site.chunk.d.ts#SITE_KEY
+### .#SITE_KEY
 export declare const SITE_KEY = "site";
 
-### build/site.chunk.d.ts#SITE_MEASURES
+### .#SITE_MEASURES
 export declare const SITE_MEASURES: readonly SiteMeasure[];
 
-### build/site.chunk.d.ts#SITE_POWER
+### .#SITE_POWER
 export declare const SITE_POWER: Expr;
 
-### build/site.chunk.d.ts#SITE_RULES
+### .#SITE_RULES
 export declare const SITE_RULES: readonly SiteRule[];
 
-### build/site.chunk.d.ts#SITE_RUNNER_SLOTS
+### .#SITE_RUNNER_SLOTS
 export declare const SITE_RUNNER_SLOTS: Expr;
 
-### build/site.chunk.d.ts#SITE_WORK_MEMORY
+### .#SITE_WORK_MEMORY
 export declare const SITE_WORK_MEMORY: Expr;
 
-### build/site.chunk.d.ts#SITE_WORK_THREADS
+### .#SITE_WORK_THREADS
 export declare const SITE_WORK_THREADS: Expr;
 
-### build/site.chunk.d.ts#SLOT_COST
+### .#SLOT_COST
 export declare const SLOT_COST: Expr;
 
-### build/site.chunk.d.ts#STOCK
+### .#SOURCE_LOAD_LOW
+export declare const SOURCE_LOAD_LOW: BackupRule;
+
+### .#STOCK
 export declare const STOCK = "stock";
 
-### build/site.chunk.d.ts#Share
+### .#STORAGE
+export declare const STORAGE: Expr;
+
+### .#Share
 export interface Share {
   readonly threads: number;
   readonly memory: number;
 }
 
-### build/site.chunk.d.ts#Site
+### .#Site
 export interface Site {
   readonly format: typeof SITE_FORMAT;
   readonly price: Quantity;
@@ -1630,10 +1393,51 @@ export interface Site {
   readonly places: readonly Place[];
 }
 
-### build/site.chunk.d.ts#SiteLevel
+### .#SiteCheckOptions
+export interface SiteCheckOptions extends SiteOptions {
+  readonly rules?: readonly SiteRule[];
+}
+
+### .#SiteCheckResult
+export type SiteCheckResult = {
+  readonly ok: true;
+  readonly findings: readonly SiteFinding[];
+} | {
+  readonly ok: false;
+  readonly problems: readonly string[];
+};
+
+### .#SiteEvaluation
+export interface SiteEvaluation<T> {
+  readonly level: SiteLevel;
+  readonly id: string;
+  readonly item: T;
+  readonly result: Result<unknown>;
+}
+
+### .#SiteEvaluationResult
+export type SiteEvaluationResult<T> = {
+  readonly ok: true;
+  readonly evaluations: readonly SiteEvaluation<T>[];
+} | {
+  readonly ok: false;
+  readonly problems: readonly string[];
+};
+
+### .#SiteFinding
+export interface SiteFinding {
+  readonly level: SiteLevel;
+  readonly id: string;
+  readonly rule: string;
+  readonly sentence: string;
+  readonly verdict: Verdict;
+  readonly detail?: string;
+}
+
+### .#SiteLevel
 export type SiteLevel = "site" | "circuit" | "room";
 
-### build/site.chunk.d.ts#SiteMeasure
+### .#SiteMeasure
 export interface SiteMeasure {
   readonly id: string;
   readonly sentence: string;
@@ -1642,7 +1446,36 @@ export interface SiteMeasure {
   readonly program: Expr;
 }
 
-### build/site.chunk.d.ts#SiteResult
+### .#SiteMeasureOptions
+export interface SiteMeasureOptions extends SiteOptions {
+  readonly measures?: readonly SiteMeasure[];
+}
+
+### .#SiteMeasureResult
+export type SiteMeasureResult = {
+  readonly ok: true;
+  readonly values: readonly SiteMeasureValue[];
+} | {
+  readonly ok: false;
+  readonly problems: readonly string[];
+};
+
+### .#SiteMeasureValue
+export interface SiteMeasureValue {
+  readonly level: SiteLevel;
+  readonly id: string;
+  readonly measure: string;
+  readonly unit: string;
+  readonly value?: number;
+  readonly detail?: string;
+}
+
+### .#SiteOptions
+export interface SiteOptions extends DesignOptions {
+  readonly continuousLoad?: number;
+}
+
+### .#SiteResult
 export type SiteResult = {
   readonly ok: true;
   readonly value: Site;
@@ -1651,7 +1484,7 @@ export type SiteResult = {
   readonly problems: readonly string[];
 };
 
-### build/site.chunk.d.ts#SiteRule
+### .#SiteRule
 export interface SiteRule {
   readonly id: string;
   readonly sentence: string;
@@ -1659,7 +1492,7 @@ export interface SiteRule {
   readonly program: Expr;
 }
 
-### build/site.chunk.d.ts#SiteTree
+### .#SiteTree
 export interface SiteTree {
   readonly space: Space<string, unknown>;
   readonly circuits: ReadonlyMap<string, string>;
@@ -1667,7 +1500,7 @@ export interface SiteTree {
   readonly machines: ReadonlyMap<string, string>;
 }
 
-### build/site.chunk.d.ts#SiteTreeResult
+### .#SiteTreeResult
 export type SiteTreeResult = {
   readonly ok: true;
   readonly value: SiteTree;
@@ -1676,94 +1509,261 @@ export type SiteTreeResult = {
   readonly problems: readonly string[];
 };
 
-### build/site.chunk.d.ts#TOTAL_COST
+### .#Slot
+export interface Slot extends CountRange {
+  readonly class: PartClass;
+  readonly optional?: boolean;
+}
+
+### .#SplitRange
+export interface SplitRange extends CountRange {
+  readonly class: string;
+}
+
+### .#SplitStage
+export interface SplitStage extends SplitRange {
+  readonly stage: string;
+}
+
+### .#StageSlot
+export interface StageSlot extends Slot {
+  readonly stage: string;
+}
+
+### .#THREADS
+export declare const THREADS: Expr;
+
+### .#TOTAL_COST
 export declare const TOTAL_COST: Expr;
 
-### build/site.chunk.d.ts#WORK_KIND
+### .#TYPED_PART_LENGTH
+export declare const TYPED_PART_LENGTH = 300;
+
+### .#TypedPart
+export interface TypedPart {
+  readonly kind: TypedPartKind;
+  readonly count: number;
+  readonly name: string;
+  readonly fields: Readonly<Record<string, TypedPartValue>>;
+  readonly facts: Readonly<Record<string, TypedPartValue>>;
+}
+
+### .#TypedPartKind
+export type TypedPartKind = PartClass | (typeof OTHER_PART_KINDS)[number];
+
+### .#TypedPartValue
+export type TypedPartValue = string | number | Quantity;
+
+### .#USABLE_FROM_POINTS
+export declare const USABLE_FROM_POINTS: Expr;
+
+### .#Verdict
+export type Verdict = "fits" | "breaks" | "unread";
+
+### .#WALL_IDLE_POWER
+export declare const WALL_IDLE_POWER: Expr;
+
+### .#WALL_POWER
+export declare const WALL_POWER: Expr;
+
+### .#WORK_KIND
 export declare const WORK_KIND = "work";
 
-### build/site.chunk.d.ts#WorkClass
+### .#WORK_MEMORY
+export declare const WORK_MEMORY: Expr;
+
+### .#WORK_STAGE_PREFIX
+export declare const WORK_STAGE_PREFIX = "work-";
+
+### .#WORK_THREADS
+export declare const WORK_THREADS: Expr;
+
+### .#WorkClass
 export interface WorkClass extends Share {
   readonly id: string;
   readonly demand?: number;
 }
 
-### build/site.chunk.d.ts#WorkLine
+### .#WorkLine
 export interface WorkLine {
   readonly class: string;
   readonly count: number;
 }
 
-### build/site.chunk.d.ts#amountOf
+### .#amountOf
 export declare function amountOf(result: Result<unknown>): {
   readonly value?: number;
   readonly detail?: string;
 };
 
-### build/site.chunk.d.ts#costVariables
+### .#backupSchema
+export declare const backupSchema: z.ZodType<Backup>;
+
+### .#backupSpace
+export declare function backupSpace(backup: Backup, options?: BackupOptions): BackupSpaceResult;
+
+### .#checkBackup
+export declare function checkBackup(backup: Backup, options?: BackupCheckOptions): BackupCheckResult;
+
+### .#checkDesign
+export declare function checkDesign(machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, options?: CheckOptions): CheckResult;
+
+### .#checkDesignConfig
+export declare function checkDesignConfig(design: DesignSpace, config: StrategyConfig, input: DesignInput, options?: DesignCheckOptions): Outcome<DesignVerdict>;
+
+### .#checkSite
+export declare function checkSite(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, options?: SiteCheckOptions): SiteCheckResult;
+
+### .#costVariables
 export declare function costVariables(options: CostOptions | undefined, catalog: ReadonlyMap<string, KnownPart>, machines: readonly Machine[]): {
   readonly problems: readonly string[];
   readonly vars: Readonly<Record<string, unknown>>;
 };
 
-### build/site.chunk.d.ts#designTree
+### .#designOf
+export declare function designOf(design: DesignSpace, config: StrategyConfig, input: DesignInput): Outcome<Design>;
+
+### .#designSpace
+export declare function designSpace(catalog: ReadonlyMap<string, KnownPart>, options?: DesignSpaceOptions): Outcome<DesignSpace>;
+
+### .#designTree
 export declare function designTree(machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, work?: readonly WorkClass[]): DesignTreeResult;
 
-### build/site.chunk.d.ts#evaluateDesign
+### .#detailOf
+export declare function detailOf(error: VexError): string;
+
+### .#evaluateBackup
+export declare function evaluateBackup<T extends {
+  readonly program: Expr;
+}>(backup: Backup, items: readonly T[], options?: BackupOptions): BackupEvaluationResult<T>;
+
+### .#evaluateDesign
 export declare function evaluateDesign<T extends {
   readonly program: Expr;
 }>(machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, items: readonly T[], options?: DesignOptions): DesignEvaluation<T>;
 
-### build/site.chunk.d.ts#fieldSchema
+### .#evaluateSite
+export declare function evaluateSite<T extends {
+  readonly level: SiteLevel;
+  readonly program: Expr;
+}>(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, items: readonly T[], options?: SiteOptions): SiteEvaluationResult<T>;
+
+### .#evolveDesigns
+export declare function evolveDesigns(design: DesignSpace, input: DesignInput, options: DesignEvolveOptions): Outcome<DesignEvolution>;
+
+### .#fieldSchema
 export declare const fieldSchema: (spec: FieldSpec) => z.ZodType;
 
-### build/site.chunk.d.ts#fieldValue
+### .#fieldValue
 export declare const fieldValue: (spec: FieldSpec, value: unknown) => unknown;
 
-### build/site.chunk.d.ts#knownPartSchema
+### .#freeCounts
+export declare function freeCounts(site: Site, fixed: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>): FreeCounts;
+
+### .#knownPartSchema
 export declare const knownPartSchema: z.ZodType<KnownPart>;
 
-### build/site.chunk.d.ts#lineRecord
+### .#levelOf
+export declare const levelOf: (energy: Expr) => Expr;
+
+### .#lineRecord
 export declare function lineRecord(part: KnownPart, count: number): Readonly<Record<string, unknown>>;
 
-### build/site.chunk.d.ts#machineSchema
+### .#machineSchema
 export declare const machineSchema: z.ZodType<Machine>;
 
-### build/site.chunk.d.ts#measureDesign
+### .#measureBackup
+export declare function measureBackup(backup: Backup, options?: BackupMeasureOptions): BackupMeasureResult;
+
+### .#measureDesign
 export declare function measureDesign(machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, options?: MeasureOptions): MeasureResult;
 
-### build/site.chunk.d.ts#partSchema
+### .#measureSite
+export declare function measureSite(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, options?: SiteMeasureOptions): SiteMeasureResult;
+
+### .#overall
+export declare function overall(findings: readonly Pick<Finding, "verdict">[]): Verdict;
+
+### .#partSchema
 export declare const partSchema: z.ZodType<Part>;
 
-### build/site.chunk.d.ts#priceListSchema
+### .#placeMachines
+export declare function placeMachines(site: Site, fixed: readonly Machine[], added: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, placement: Placement): Outcome<readonly Place[]>;
+
+### .#priceListSchema
 export declare const priceListSchema: z.ZodType<PriceList>;
 
-### build/site.chunk.d.ts#readCatalog
+### .#readBackup
+export declare function readBackup(value: unknown): BackupResult;
+
+### .#readCatalog
 export declare function readCatalog(values: readonly unknown[]): CatalogResult;
 
-### build/site.chunk.d.ts#readKnownCatalog
+### .#readKnownCatalog
 export declare function readKnownCatalog(values: readonly unknown[]): CatalogResult<KnownPart>;
 
-### build/site.chunk.d.ts#readPrices
+### .#readPrices
 export declare function readPrices(value: unknown): PriceListResult;
 
-### build/site.chunk.d.ts#readSite
+### .#readSite
 export declare function readSite(value: unknown): SiteResult;
 
-### build/site.chunk.d.ts#siteSchema
+### .#readTypedPart
+export declare function readTypedPart(text: string): TypedPart;
+
+### .#siteSchema
 export declare const siteSchema: z.ZodType<Site>;
 
-### build/site.chunk.d.ts#siteTree
+### .#siteTree
 export declare function siteTree(site: Site, machines: readonly Machine[], catalog: ReadonlyMap<string, KnownPart>, work?: readonly WorkClass[]): SiteTreeResult;
 
-### build/site.chunk.d.ts#siteWorkMeasures
+### .#siteWorkMeasures
 export declare function siteWorkMeasures(classes: readonly WorkClass[]): readonly SiteMeasure[];
 
-### build/site.chunk.d.ts#siteWorkRules
+### .#siteWorkRules
 export declare function siteWorkRules(classes: readonly WorkClass[]): readonly SiteRule[];
 
-### build/site.chunk.d.ts#workMeasures
+### .#sweepDesigns
+export declare function sweepDesigns(design: DesignSpace, input: DesignInput, options: DesignSweepOptions): Outcome<DesignSweep>;
+
+### .#unitsInFree
+export declare function unitsInFree(threads: Expr, memory: Expr): Expr;
+
+### .#verdictOf
+export declare function verdictOf(result: Result<unknown>): {
+  readonly verdict: Verdict;
+  readonly detail?: string;
+};
+
+### .#withSpaceWork
+export declare function withSpaceWork<T extends DesignOptions>(design: DesignSpace, options: T): T;
+
+### .#workCapacity
+export declare function workCapacity(work: WorkClass): Expr;
+
+### .#workMeasures
 export declare function workMeasures(classes: readonly WorkClass[]): readonly Measure[];
 
-### build/site.chunk.d.ts#workRecord
+### .#workObjectives
+export declare function workObjectives(classes: readonly WorkClass[]): readonly DesignObjective[];
+
+### .#workRecord
 export declare function workRecord(work: WorkClass, count: number): Readonly<Record<string, unknown>>;
+
+### .#workStage
+export declare const workStage: (id: string) => string;
+
+### .#workUnits
+export declare const workUnits: (id: string) => Expr;
+
+### ./sample#SAMPLE_MACHINE
+export declare const SAMPLE_MACHINE: Machine;
+
+### ./sample#SAMPLE_PARTS
+export declare const SAMPLE_PARTS: readonly Part[];
+
+### ./sample#SAMPLE_PRICES
+export declare const SAMPLE_PRICES: PriceList;
+
+### ./sample#SAMPLE_SITE
+export declare const SAMPLE_SITE: Site;
