@@ -244,7 +244,7 @@ importers:
         version: 0.1.8
       '@mark1russell7/strategy-space':
         specifier: ^0.1.1
-        version: 0.1.3
+        version: 0.1.4
       '@mark1russell7/vex':
         specifier: ^0.19.1
         version: 0.19.1(zod@4.6.7)
@@ -866,8 +866,8 @@ packages:
     resolution: {integrity: sha512-E3zTfOPDRFE/KdvETa4PqXMu5Vm9eG7Ipy+oMAptB1kDMAQX9y2By+sH17sIezHoqODFWldi2+GwPNMaW301Vg==}
     engines: {node: '>=22'}
 
-  '@mark1russell7/strategy-space@0.1.3':
-    resolution: {integrity: sha512-d4CjXn9fVxMqTJXcuk5C8rVc8B/fPbZkeL9nsZTyLGLnuzaXl4mUHMJXxzV1zkhQKZnMnvY27WDSOO0mAPtdFQ==}
+  '@mark1russell7/strategy-space@0.1.4':
+    resolution: {integrity: sha512-nuye2ygRYh6QamsurGcox+ZDdQliT1aPTO8YoGCmmOiMeOv4mNkVdc+uZzXkZ6ilsHXcWFuMtT/4eFJG+k1tfQ==}
     engines: {node: '>=22'}
 
   '@mark1russell7/template-cli@0.1.18':
@@ -2500,14 +2500,14 @@ snapshots:
   '@mark1russell7/strategy-search@0.1.8':
     dependencies:
       '@mark1russell7/rigor-generators': 0.2.13
-      '@mark1russell7/strategy-space': 0.1.3
+      '@mark1russell7/strategy-space': 0.1.4
 
   '@mark1russell7/strategy-space@0.0.5':
     dependencies:
       '@mark1russell7/rigor-generators': 0.1.19
       '@mark1russell7/rigor-statistics': 0.1.29
 
-  '@mark1russell7/strategy-space@0.1.3':
+  '@mark1russell7/strategy-space@0.1.4':
     dependencies:
       '@mark1russell7/rigor-generators': 0.2.13
       '@mark1russell7/rigor-statistics': 0.2.51
