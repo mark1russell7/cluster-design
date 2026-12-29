@@ -44,6 +44,12 @@ describe("runnerSlots", () => {
     expect(runnerSlots({ job: JOB, machine: { threads: 16, memory: Number.NaN }, reserve: NONE })).toBe(0);
   });
 
+  it("ignores a field of the job that is not a resource", () => {
+    const lab: WorkClass = { id: "lab", threads: 2, memory: 4 };
+    // The threads give 16 / 2 = 8 jobs, and the memory gives (64 - 2) / 4 = 15.5 jobs.
+    expect(runnerSlots({ job: lab, machine: { threads: 16, memory: 64 }, reserve: { threads: 0, memory: 2 } })).toBe(8);
+  });
+
   it("needs each resource of the job in the machine", () => {
     // @ts-expect-error -- The machine has no memory.
     expect(runnerSlots({ job: { memory: 1 }, machine: {}, reserve: { memory: 0 } })).toBe(0);
@@ -84,6 +90,16 @@ describe("runnerSlots and the program RUNNER_SLOTS", () => {
     processors: fc.integer({ min: 1, max: 2 }),
     modules: fc.integer({ min: 1, max: 8 }),
     units: fc.integer({ min: 0, max: 6 }),
+  });
+
+  it("differ for a job with a size of 0: measureDesign gives a problem, and the function gives 0", () => {
+    const parts = [partOf("cpu"), partOf("memory")];
+    const machine: Machine = { id: "node", lines: parts.map(({ id }) => ({ part: id, count: 1 })) };
+    const options = { reserve: NONE, work: [] };
+    expect(valuesOf(machine, parts, { ...options, job: JOB }).slots).toBeGreaterThan(0);
+    const job: Share = { threads: 0, memory: 16 };
+    expect(() => valuesOf(machine, parts, { ...options, job })).toThrow(/a job are not more than 0/);
+    expect(runnerSlots({ job, machine: { threads: 16, memory: 64 }, reserve: NONE })).toBe(0);
   });
 
   it("give the same count for each machine, job, reserve and work", () => {

@@ -23,18 +23,24 @@ export interface SlotInput<R extends SlotResource = SlotResource> {
   readonly work?: Readonly<Record<NoInfer<R>, number>> | undefined;
 }
 
+/** Each resource of a share. The type fails the build when `Share` gets a field that is not here. */
+const RESOURCES = Object.keys({ threads: true, memory: true } satisfies Record<SlotResource, true>) as readonly SlotResource[];
+
 /**
  * This function gives the CI jobs that a machine runs at one time, as the program `RUNNER_SLOTS` gives them. It is a function with no effect.
  * The count is the smallest quotient of a free amount by the size of a job. It is rounded down, and it is not less than 0.
  * The free amount is the amount of the machine less the reserve and less the other work.
  *
  * A job with no resource, or with a size that is not more than 0, gives 0. An amount that is not a number also gives 0.
+ * `measureDesign` is different here: it gives a problem and no count for a size that is not more than 0.
+ * The function ignores each field of the job that is not a resource, for example the `id` of a `WorkClass`.
  *
  * @param input - The size of a job, the machine, its reserve and its other work
  * @returns The count of the jobs
  */
 export function runnerSlots<R extends SlotResource>({ job, machine, reserve, work }: SlotInput<R>): number {
-  const quotients = (Object.keys(job) as R[]).map((resource) => (job[resource] > 0 ? (machine[resource] - reserve[resource] - (work?.[resource] ?? 0)) / job[resource] : 0));
+  const named = RESOURCES.filter((resource): resource is R => Object.hasOwn(job, resource));
+  const quotients = named.map((resource) => (job[resource] > 0 ? (machine[resource] - reserve[resource] - (work?.[resource] ?? 0)) / job[resource] : 0));
   const slots = quotients.length === 0 ? 0 : Math.floor(Math.max(0, Math.min(...quotients)));
   return Number.isNaN(slots) ? 0 : slots;
 }
