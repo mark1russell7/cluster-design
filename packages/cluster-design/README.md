@@ -145,6 +145,17 @@ const result = measureDesign(machines, catalog, { job: { threads: 2, memory: 7 }
 
 `evaluateDesign` evaluates other programs at each machine of a design, with the same tree and the same variables.
 
+The function `runnerSlots` gives the same count from plain numbers, with no design and no Vex program. It is for a caller that knows only the resources of a machine. A resource that the job does not name is no limit:
+
+```ts
+import { runnerSlots } from "@mark1russell7/cluster-design/slots";
+
+runnerSlots({ job: { threads: 4, memory: 16 }, machine: { threads: 16, memory: 64 }, reserve: { threads: 0, memory: 2 } }); // 3
+runnerSlots({ job: { memory: 1.5 }, machine: { memory: 128 }, reserve: { memory: 2 } }); // 84
+```
+
+The field `work` gives the resources that other work takes. The function has no default reserve. A job with a size of 0 or less gives 0. A property test holds the function and the program `RUNNER_SLOTS` equal for random machines, jobs, reserves and work lines. The entry `/slots` loads no other module.
+
 ### A mix of work
 
 A machine can run other work next to its CI jobs: sessions, workers of quick checks, services or labs. The option `work` gives the classes of work. Each class has an id, and one unit of the class takes its threads and its memory. A class that shares the processors gives the mean threads of one unit. The work lines of a machine give the count of the units of each class.
