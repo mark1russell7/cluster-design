@@ -29,6 +29,7 @@
   "exports": {
     ".": "./src/index.ts",
     "./sample": "./src/sample.ts",
+    "./slots": "./src/slots.ts",
     "./package.json": "./package.json"
   },
   "files": [
@@ -77,6 +78,11 @@
         "types": "./build/sample.d.ts",
         "import": "./build/sample.js",
         "default": "./build/sample.js"
+      },
+      "./slots": {
+        "types": "./build/slots.d.ts",
+        "import": "./build/slots.js",
+        "default": "./build/slots.js"
       },
       "./package.json": "./package.json"
     }

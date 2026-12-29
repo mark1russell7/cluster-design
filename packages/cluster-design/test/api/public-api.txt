@@ -195,6 +195,8 @@ SiteRule: .#SiteRule
 SiteTree: .#SiteTree
 SiteTreeResult: .#SiteTreeResult
 Slot: .#Slot
+type SlotInput: .#SlotInput
+type SlotResource: .#SlotResource
 SplitRange: .#SplitRange
 SplitStage: .#SplitStage
 StageSlot: .#StageSlot
@@ -250,6 +252,7 @@ readKnownCatalog: .#readKnownCatalog
 readPrices: .#readPrices
 readSite: .#readSite
 readTypedPart: .#readTypedPart
+runnerSlots: .#runnerSlots
 siteSchema: .#siteSchema
 siteTree: .#siteTree
 siteWorkMeasures: .#siteWorkMeasures
@@ -271,6 +274,13 @@ SAMPLE_MACHINE: ./sample#SAMPLE_MACHINE
 SAMPLE_PARTS: ./sample#SAMPLE_PARTS
 SAMPLE_PRICES: ./sample#SAMPLE_PRICES
 SAMPLE_SITE: ./sample#SAMPLE_SITE
+
+## ./slots (build/slots.d.ts): names
+
+type Share: .#Share
+SlotInput: .#SlotInput
+SlotResource: .#SlotResource
+runnerSlots: .#runnerSlots
 
 ## Declarations
 
@@ -1515,6 +1525,17 @@ export interface Slot extends CountRange {
   readonly optional?: boolean;
 }
 
+### .#SlotInput
+export interface SlotInput<R extends SlotResource = SlotResource> {
+  readonly job: Readonly<Record<R, number>>;
+  readonly machine: Readonly<Record<NoInfer<R>, number>>;
+  readonly reserve: Readonly<Record<NoInfer<R>, number>>;
+  readonly work?: Readonly<Record<NoInfer<R>, number>> | undefined;
+}
+
+### .#SlotResource
+export type SlotResource = keyof Share;
+
 ### .#SplitRange
 export interface SplitRange extends CountRange {
   readonly class: string;
@@ -1710,6 +1731,9 @@ export declare function readSite(value: unknown): SiteResult;
 
 ### .#readTypedPart
 export declare function readTypedPart(text: string): TypedPart;
+
+### .#runnerSlots
+export declare function runnerSlots<R extends SlotResource>({ job, machine, reserve, work }: SlotInput<R>): number;
 
 ### .#siteSchema
 export declare const siteSchema: z.ZodType<Site>;

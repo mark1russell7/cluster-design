@@ -16,6 +16,7 @@ export * from "./rules.ts";
 export * from "./evaluate.ts";
 export * from "./check.ts";
 export * from "./measure.ts";
+export { runnerSlots, type SlotInput, type SlotResource } from "./slots.ts";
 export * from "./site.ts";
 export * from "./site-formulas.ts";
 export * from "./site-check.ts";
