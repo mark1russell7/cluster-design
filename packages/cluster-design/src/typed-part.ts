@@ -4,6 +4,7 @@
  * person checks it. The reader gives no field that the line does not tell.
  */
 import { quantity, type Quantity } from "@mark1russell7/quantity";
+import { definedFields } from "@mark1russell7/system-stack";
 import type { PartClass } from "./parts.ts";
 
 /** The kinds of a typed part that are not a part class: a small board, a battery backup, network gear, a cable and `other`. */
@@ -79,9 +80,6 @@ function countOfLine(line: string): { readonly count: number; readonly name: str
   return { count: Math.max(1, Number(counted ?? 1)), name: name.trim() === "" ? line : name.trim(), size };
 }
 
-const drop = (values: Readonly<Record<string, TypedPartValue | undefined>>): Record<string, TypedPartValue> =>
-  Object.fromEntries(Object.entries(values).filter((entry): entry is [string, TypedPartValue] => entry[1] !== undefined));
-
 /**
  * This function reads one typed line as a part. A line with no known word gives the kind `other`.
  *
@@ -102,8 +100,8 @@ export function readTypedPart(text: string): TypedPart {
     kind,
     count,
     name,
-    fields: drop(fields),
-    facts: drop(facts),
+    fields: definedFields(fields),
+    facts: definedFields(facts),
   });
   switch (kind) {
     case "memory": {

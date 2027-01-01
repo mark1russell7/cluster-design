@@ -28,7 +28,8 @@ describe("the reader of a typed part", () => {
   });
 
   it("gives no field that the line does not tell", () => {
-    expect(readTypedPart("some RAM")).toEqual({ kind: "memory", count: 1, name: "some RAM", fields: { modules: 1 }, facts: {} });
+    // The strict check also finds a field that has the value `undefined`.
+    expect(readTypedPart("some RAM")).toStrictEqual({ kind: "memory", count: 1, name: "some RAM", fields: { modules: 1 }, facts: {} });
   });
 
   it("reads the count, the size, the type and the form of each memory line", () => {
