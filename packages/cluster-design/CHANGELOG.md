@@ -1,5 +1,11 @@
 # @mark1russell7/cluster-design
 
+## 0.6.4
+
+### Patch Changes
+
+- 067ef78: `readTypedPart` uses `definedFields` of `@mark1russell7/system-stack`, and its own copy is gone. The results are the same.
+
 ## 0.6.3
 
 ### Patch Changes
